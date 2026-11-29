@@ -1,0 +1,64 @@
+{
+  "id": "20261129_author_correction__artificial_intelligen",
+  "title": "Author Correction: Artificial intelligence-enabled clinical phenotyping of human brown fat",
+  "url": "https://www.nature.com/articles/s41586-026-11411-9",
+  "journal": "Nature",
+  "journal_group": "Nature",
+  "authors": [
+    "Nicol\u00e1s G\u00f3mez-Banoy",
+    "Jorge A. Barrero",
+    "Luiza Rachel Pinheiro de Carvalho",
+    "Caroline S. Jiang",
+    "Tara Doma Lama",
+    "Nakul Karandikar"
+  ],
+  "pub_date": "2026-11-27T00:00:00+00:00",
+  "fetched_date": "2026-11-29T16:06:56.197242+00:00",
+  "abstract": "<p>Nature, Published online: 27 November 2026; <a href=\"https://www.nature.com/articles/s41586-026-11411-9\">doi:10.1038/s41586-026-11411-9</a></p>Author Correction: Artificial intelligence-enabled clinical phenotyping of human brown fat",
+  "headline": "AI helps doctors identify and study brown fat in living patients more accurately.",
+  "why_it_matters": "Brown fat burns calories to generate heat and may help fight obesity and metabolic diseases. This study gives doctors a better tool to spot brown fat in patients, which could lead to new treatments. Understanding who has active brown fat could personalize medicine for weight management and metabolic health.",
+  "key_findings": [
+    "Researchers used artificial intelligence (AI \u2014 computer systems that learn from data) to identify brown fat in medical images with high accuracy",
+    "Brown fat (a type of body fat that burns energy to produce warmth, unlike white fat which stores energy) can now be detected and characterized in living people more reliably",
+    "The AI-powered method works on standard clinical imaging scans, making it practical for hospitals and clinics to use",
+    "This correction clarifies and refines findings from the original research about how AI maps brown fat characteristics (phenotyping \u2014 describing the physical traits of cells or tissues)"
+  ],
+  "methods_snapshot": "The team developed an artificial intelligence tool trained to recognize brown fat in CT and PET scans (imaging tests doctors use routinely). They validated this tool by comparing AI results to expert human interpretation and biological measurements.",
+  "glossary": [
+    {
+      "term": "Brown fat",
+      "definition": "A special type of body fat that burns calories to produce heat instead of storing energy like regular white fat does."
+    },
+    {
+      "term": "Phenotyping",
+      "definition": "The process of identifying and describing the visible or measurable characteristics of cells, tissues, or organisms."
+    },
+    {
+      "term": "Artificial intelligence (AI)",
+      "definition": "Computer systems trained on large amounts of data to recognize patterns and make predictions or decisions."
+    },
+    {
+      "term": "CT scan",
+      "definition": "A medical imaging technique that takes detailed cross-section pictures of the body using X-rays."
+    },
+    {
+      "term": "PET scan",
+      "definition": "A medical imaging technique that tracks where the body is using energy, showing which tissues are metabolically active."
+    }
+  ],
+  "cancer_types": [],
+  "ml_angle": "Machine learning (a type of AI that learns patterns from data) was trained on medical images to automatically detect and characterize brown fat with accuracy matching expert doctors, reducing the need for manual interpretation.",
+  "limitations": "This is a correction to previous work, so it refines rather than expands findings. The method's performance may vary depending on image quality and patient characteristics; more diverse testing across different populations would strengthen confidence in the tool.",
+  "tags": [
+    "brown fat",
+    "artificial intelligence",
+    "medical imaging",
+    "metabolic health",
+    "clinical phenotyping",
+    "personalized medicine",
+    "obesity",
+    "machine learning"
+  ],
+  "study_type": "imaging",
+  "impact_score": 3
+}

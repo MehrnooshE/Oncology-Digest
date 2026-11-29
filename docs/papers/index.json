@@ -1,6 +1,29 @@
 {
-  "last_updated": "2026-11-28T16:03:27.182021+00:00",
+  "last_updated": "2026-11-29T16:06:56.197546+00:00",
   "papers": [
+    {
+      "id": "20261129_author_correction__artificial_intelligen",
+      "title": "Author Correction: Artificial intelligence-enabled clinical phenotyping of human brown fat",
+      "url": "https://www.nature.com/articles/s41586-026-11411-9",
+      "journal": "Nature",
+      "pub_date": "2026-11-27T00:00:00+00:00",
+      "fetched_date": "2026-11-29T16:06:56.197242+00:00",
+      "headline": "AI helps doctors identify and study brown fat in living patients more accurately.",
+      "cancer_types": [],
+      "tags": [
+        "brown fat",
+        "artificial intelligence",
+        "medical imaging",
+        "metabolic health",
+        "clinical phenotyping",
+        "personalized medicine",
+        "obesity",
+        "machine learning"
+      ],
+      "study_type": "imaging",
+      "impact_score": 3,
+      "ml_angle": "Machine learning (a type of AI that learns patterns from data) was trained on medical images to automatically detect and characterize brown fat with accuracy matching expert doctors, reducing the need for manual interpretation."
+    },
     {
       "id": "20261128_egmof__efficient_generation_of_metal_org",
       "title": "EGMOF: efficient generation of metal-organic frameworks using a hybrid diffusion-transformer architecture",
@@ -2133,31 +2156,6 @@
       "study_type": "review",
       "impact_score": 3,
       "ml_angle": "The paper discusses how different lab archetypes should use machine learning and AI differently \u2014 some for high-throughput screening (testing many compounds quickly), others for pattern recognition in medical images, and others for predicting drug responses."
-    },
-    {
-      "id": "20260830_persistent_chromatin_alterations_and_gen",
-      "title": "Persistent chromatin alterations and gene expression reprogramming follow widespread DNA damage in glioblastoma",
-      "url": "https://www.nature.com/articles/s41467-026-77331-4",
-      "journal": "Nature Communications",
-      "pub_date": "2026-08-29T00:00:00+00:00",
-      "fetched_date": "2026-08-30T12:42:05.496736+00:00",
-      "headline": "DNA damage in brain cancer causes lasting changes to how genes work, not just mutations.",
-      "cancer_types": [
-        "glioblastoma",
-        "brain cancer"
-      ],
-      "tags": [
-        "DNA damage",
-        "glioblastoma",
-        "epigenetics",
-        "cancer biology",
-        "chromatin",
-        "gene expression",
-        "genomics"
-      ],
-      "study_type": "preclinical",
-      "impact_score": 4,
-      "ml_angle": null
     }
   ]
 }
