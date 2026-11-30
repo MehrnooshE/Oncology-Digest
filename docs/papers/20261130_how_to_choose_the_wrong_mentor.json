@@ -1,0 +1,54 @@
+{
+  "id": "20261130_how_to_choose_the_wrong_mentor",
+  "title": "How to choose the wrong mentor",
+  "url": "https://www.nature.com/articles/s41568-026-01010-1",
+  "journal": "Nature Reviews Cancer",
+  "journal_group": "Nature",
+  "authors": [
+    "Itai Yanai"
+  ],
+  "pub_date": "2026-11-30T00:00:00+00:00",
+  "fetched_date": "2026-11-30T20:03:55.016407+00:00",
+  "abstract": "<p>Nature Reviews Cancer, Published online: 30 November 2026; <a href=\"https://www.nature.com/articles/s41568-026-01010-1\">doi:10.1038/s41568-026-01010-1</a></p>Choosing a mentor is one of the most consequential decisions a young scientist can make. In this Comment, Itai Yanai outlines common ways scientists choose a mentor, why these criteria can be misleading and what qualities may matter more for a successful mentoring relationship.",
+  "headline": "Young scientists often pick mentors for the wrong reasons, harming their careers.",
+  "why_it_matters": "Cancer researchers need good mentors to develop into excellent scientists who make breakthrough discoveries. If young researchers choose mentors poorly, they may waste years learning bad habits or working on dead-end projects instead of contributing to new cancer treatments. Better mentoring also means more diverse voices in cancer research, which leads to better science for everyone.",
+  "key_findings": [
+    "Scientists commonly choose mentors based on reputation or prestige, but famous names don't guarantee good teaching or career support.",
+    "Picking a mentor solely because they won a big award or published in top journals is misleading\u2014these don't predict mentoring quality.",
+    "What actually matters for success: a mentor who gives honest feedback, stays invested in your growth, and helps you build your own scientific identity and network.",
+    "Personal fit and communication style matter more than the mentor's CV (curriculum vitae, or resume)\u2014you need someone who understands how you work best.",
+    "Early-career scientists should evaluate mentors on how they treat students and whether they create an environment where people can take creative risks and learn from failure."
+  ],
+  "methods_snapshot": "This is a perspective essay by an experienced cancer researcher analyzing published studies and his own observations about mentoring relationships in science. The author synthesizes evidence on what makes mentoring work and what criteria junior scientists should use to choose advisors.",
+  "glossary": [
+    {
+      "term": "Mentor",
+      "definition": "An experienced scientist who guides a younger researcher's training and career development."
+    },
+    {
+      "term": "Early-career scientist",
+      "definition": "A researcher in the first 5-10 years after earning their PhD, still building their independent research program."
+    },
+    {
+      "term": "Prestige or reputation",
+      "definition": "How famous or highly regarded a scientist is in their field, often based on publications or awards."
+    },
+    {
+      "term": "Research program",
+      "definition": "The collection of projects and questions a scientist works on over time."
+    }
+  ],
+  "cancer_types": [],
+  "ml_angle": null,
+  "limitations": "This is an opinion piece based on experience and observations rather than a controlled study measuring mentoring outcomes. The advice may not apply equally across different scientific fields, institutions, or cultures with different mentoring traditions.",
+  "tags": [
+    "mentorship",
+    "career development",
+    "scientific training",
+    "early-career researchers",
+    "professional relationships",
+    "research culture"
+  ],
+  "study_type": "review",
+  "impact_score": 3
+}

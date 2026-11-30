@@ -1,6 +1,27 @@
 {
-  "last_updated": "2026-11-29T16:06:56.197546+00:00",
+  "last_updated": "2026-11-30T20:03:55.016712+00:00",
   "papers": [
+    {
+      "id": "20261130_how_to_choose_the_wrong_mentor",
+      "title": "How to choose the wrong mentor",
+      "url": "https://www.nature.com/articles/s41568-026-01010-1",
+      "journal": "Nature Reviews Cancer",
+      "pub_date": "2026-11-30T00:00:00+00:00",
+      "fetched_date": "2026-11-30T20:03:55.016407+00:00",
+      "headline": "Young scientists often pick mentors for the wrong reasons, harming their careers.",
+      "cancer_types": [],
+      "tags": [
+        "mentorship",
+        "career development",
+        "scientific training",
+        "early-career researchers",
+        "professional relationships",
+        "research culture"
+      ],
+      "study_type": "review",
+      "impact_score": 3,
+      "ml_angle": null
+    },
     {
       "id": "20261129_author_correction__artificial_intelligen",
       "title": "Author Correction: Artificial intelligence-enabled clinical phenotyping of human brown fat",
@@ -2134,28 +2155,6 @@
       "study_type": "multi-omics",
       "impact_score": 4,
       "ml_angle": null
-    },
-    {
-      "id": "20260831_what_s_your_lab_s_archetype__the_answer_",
-      "title": "What\u2019s your lab\u2019s archetype? The answer could inform how you use AI",
-      "url": "https://www.nature.com/articles/d41586-026-02543-z",
-      "journal": "Nature",
-      "pub_date": "2026-08-31T00:00:00+00:00",
-      "fetched_date": "2026-08-31T14:58:14.743396+00:00",
-      "headline": "Different research labs should adopt AI strategies tailored to their specific goals and structure.",
-      "cancer_types": [],
-      "tags": [
-        "AI strategy",
-        "cancer research",
-        "lab management",
-        "machine learning",
-        "research optimization",
-        "precision medicine",
-        "computational biology"
-      ],
-      "study_type": "review",
-      "impact_score": 3,
-      "ml_angle": "The paper discusses how different lab archetypes should use machine learning and AI differently \u2014 some for high-throughput screening (testing many compounds quickly), others for pattern recognition in medical images, and others for predicting drug responses."
     }
   ]
 }
