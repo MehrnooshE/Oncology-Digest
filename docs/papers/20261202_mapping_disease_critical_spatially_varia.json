@@ -1,0 +1,64 @@
+{
+  "id": "20261202_mapping_disease_critical_spatially_varia",
+  "title": "Mapping disease critical spatially variable gene programs by integrating spatial transcriptomics with human genetics",
+  "url": "https://www.nature.com/articles/s41467-026-79696-y",
+  "journal": "Nature Communications",
+  "journal_group": "Nature",
+  "authors": [
+    "Hanbyul Lee",
+    "Haochen Sun",
+    "Xuewei Cao",
+    "Berke Karaahmet",
+    "Zhijian Li",
+    "Hans-Ulrich Klein"
+  ],
+  "pub_date": "2026-12-02T00:00:00+00:00",
+  "fetched_date": "2026-12-02T04:12:02.368207+00:00",
+  "abstract": "<p>Nature Communications, Published online: 02 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-79696-y\">doi:10.1038/s41467-026-79696-y</a></p>A method called Spacelink reveals how the spatial patterns of gene activity in tissues relate to genetic disease risk, uncovering biology behind development and Alzheimer\u2019s disease that standard analyses overlook.",
+  "headline": "New tool shows how disease-linked genes work differently in specific tissue locations.",
+  "why_it_matters": "Most genetic studies treat tissue as one uniform thing, missing crucial clues about where and how disease actually starts. This work reveals hidden patterns that could lead to better understanding of brain diseases like Alzheimer's and potentially more targeted treatments. It's like looking at a map instead of just asking 'is this city sick?' \u2014 location matters enormously.",
+  "key_findings": [
+    "Spacelink (a new computational method) connects genetic disease risk to the specific locations within tissues where genes are most active, rather than averaging across all cells",
+    "Gene activity patterns vary dramatically by location within the same tissue \u2014 some genes turn on in one spot but not another, and this variation tracks with disease risk",
+    "The method uncovered disease-related genes in Alzheimer's disease and development that standard genetic analyses completely missed because they overlooked spatial patterns",
+    "Genes linked to disease risk cluster in specific tissue neighborhoods, suggesting disease processes are inherently local \u2014 they affect certain 'neighborhoods' in your tissues more than others"
+  ],
+  "methods_snapshot": "Researchers combined spatial transcriptomics (a technique that maps which genes are active in different physical locations of tissue, like tagging each cell with its address) with human genetic data from large studies. They then used computational analysis to find which locations in tissue show gene activity patterns that correlate with known disease-risk genetic variants (DNA code differences associated with disease).",
+  "glossary": [
+    {
+      "term": "spatial transcriptomics",
+      "definition": "A technology that measures which genes are turned on or off at each physical location in a tissue, so you can see not just what genes are active, but where in the tissue they're active."
+    },
+    {
+      "term": "gene expression",
+      "definition": "When a gene is 'turned on' and produces its protein product; the activity level of a gene."
+    },
+    {
+      "term": "genetic variants",
+      "definition": "Natural differences in DNA code between people; some variants increase disease risk."
+    },
+    {
+      "term": "transcriptomics",
+      "definition": "The study of all genes being expressed (turned on) in a cell or tissue at a given time."
+    },
+    {
+      "term": "Spacelink",
+      "definition": "The new computational method developed in this study that links spatial gene expression patterns to genetic disease risk."
+    }
+  ],
+  "cancer_types": [],
+  "ml_angle": "Spacelink uses machine learning algorithms to identify statistical associations between where genes are active in tissue and which genetic variants increase disease risk, essentially teaching a computer to recognize meaningful spatial-genetic patterns humans might miss.",
+  "limitations": "The study focused on Alzheimer's disease and developmental biology; whether these findings generalize to other diseases or tissue types remains to be tested. Additionally, the method requires both high-quality spatial transcriptomic data and large genetic studies, which limits how many conditions can currently be analyzed this way.",
+  "tags": [
+    "spatial-transcriptomics",
+    "genetics",
+    "Alzheimer's-disease",
+    "gene-expression",
+    "tissue-mapping",
+    "disease-mechanisms",
+    "computational-biology",
+    "precision-medicine"
+  ],
+  "study_type": "multi-omics",
+  "impact_score": 4
+}

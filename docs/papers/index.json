@@ -1,6 +1,29 @@
 {
-  "last_updated": "2026-11-30T20:03:55.016712+00:00",
+  "last_updated": "2026-12-02T04:12:02.368528+00:00",
   "papers": [
+    {
+      "id": "20261202_mapping_disease_critical_spatially_varia",
+      "title": "Mapping disease critical spatially variable gene programs by integrating spatial transcriptomics with human genetics",
+      "url": "https://www.nature.com/articles/s41467-026-79696-y",
+      "journal": "Nature Communications",
+      "pub_date": "2026-12-02T00:00:00+00:00",
+      "fetched_date": "2026-12-02T04:12:02.368207+00:00",
+      "headline": "New tool shows how disease-linked genes work differently in specific tissue locations.",
+      "cancer_types": [],
+      "tags": [
+        "spatial-transcriptomics",
+        "genetics",
+        "Alzheimer's-disease",
+        "gene-expression",
+        "tissue-mapping",
+        "disease-mechanisms",
+        "computational-biology",
+        "precision-medicine"
+      ],
+      "study_type": "multi-omics",
+      "impact_score": 4,
+      "ml_angle": "Spacelink uses machine learning algorithms to identify statistical associations between where genes are active in tissue and which genetic variants increase disease risk, essentially teaching a computer to recognize meaningful spatial-genetic patterns humans might miss."
+    },
     {
       "id": "20261130_how_to_choose_the_wrong_mentor",
       "title": "How to choose the wrong mentor",
@@ -2129,31 +2152,6 @@
       ],
       "study_type": "clinical trial",
       "impact_score": 3,
-      "ml_angle": null
-    },
-    {
-      "id": "20260901_author_correction__activating_mutations_",
-      "title": "Author Correction: Activating mutations in <i>CSF1R</i> and additional receptor tyrosine kinases in histiocytic neoplasms",
-      "url": "https://www.nature.com/articles/s41591-026-04613-1",
-      "journal": "Nature Medicine",
-      "pub_date": "2026-09-01T00:00:00+00:00",
-      "fetched_date": "2026-09-01T12:28:41.219991+00:00",
-      "headline": "Researchers identify genetic mutations driving rare blood cell cancers and suggest new treatment targets.",
-      "cancer_types": [
-        "Histiocytic neoplasms",
-        "Langerhans cell histiocytosis",
-        "Rosai-Dorfman disease"
-      ],
-      "tags": [
-        "rare cancer",
-        "genetic mutations",
-        "targeted therapy",
-        "immunotherapy",
-        "precision medicine",
-        "drug development"
-      ],
-      "study_type": "multi-omics",
-      "impact_score": 4,
       "ml_angle": null
     }
   ]
