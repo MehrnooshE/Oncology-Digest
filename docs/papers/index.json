@@ -1,6 +1,31 @@
 {
-  "last_updated": "2026-12-02T04:12:02.368528+00:00",
+  "last_updated": "2026-12-03T08:50:38.305300+00:00",
   "papers": [
+    {
+      "id": "20261203_suv39h1_2_mediated_h3k9me3_restricts_erv",
+      "title": "SUV39H1/2-mediated H3K9me3 restricts ERV-induced immune response in acute myeloid leukemia cells",
+      "url": "https://www.nature.com/articles/s41467-026-80356-4",
+      "journal": "Nature Communications",
+      "pub_date": "2026-12-03T00:00:00+00:00",
+      "fetched_date": "2026-12-03T08:50:38.305004+00:00",
+      "headline": "Blocking a protein that silences genes awakens cancer-fighting immune responses in blood cancer.",
+      "cancer_types": [
+        "acute myeloid leukemia"
+      ],
+      "tags": [
+        "epigenetics",
+        "gene-silencing",
+        "immunotherapy",
+        "blood-cancer",
+        "viral-sequences",
+        "precision-medicine",
+        "drug-target",
+        "immune-checkpoint"
+      ],
+      "study_type": "preclinical",
+      "impact_score": 4,
+      "ml_angle": null
+    },
     {
       "id": "20261202_mapping_disease_critical_spatially_varia",
       "title": "Mapping disease critical spatially variable gene programs by integrating spatial transcriptomics with human genetics",
@@ -2128,30 +2153,6 @@
       ],
       "study_type": "review",
       "impact_score": 4,
-      "ml_angle": null
-    },
-    {
-      "id": "20260902_atezolizumab_in_early_triple_negative_br",
-      "title": "Atezolizumab in early triple-negative breast cancer: the randomized phase 3 NSABP B-59/GeparDouze trial",
-      "url": "https://www.nature.com/articles/s41591-026-04565-6",
-      "journal": "Nature Medicine",
-      "pub_date": "2026-09-01T00:00:00+00:00",
-      "fetched_date": "2026-09-02T12:02:09.590148+00:00",
-      "headline": "New immunotherapy drug didn't improve survival in early triple-negative breast cancer.",
-      "cancer_types": [
-        "triple-negative breast cancer"
-      ],
-      "tags": [
-        "immunotherapy",
-        "breast cancer",
-        "clinical trial",
-        "triple-negative",
-        "tumor microenvironment",
-        "personalized medicine",
-        "chemotherapy"
-      ],
-      "study_type": "clinical trial",
-      "impact_score": 3,
       "ml_angle": null
     }
   ]
