@@ -1,0 +1,73 @@
+{
+  "id": "20261204_cryo_em_analysis_of_malignant_hypertherm",
+  "title": "Cryo-EM analysis of malignant hyperthermia RyR1 shows symmetry-breaking pore block by the 1,4-benzothiazepine S107",
+  "url": "https://www.nature.com/articles/s41467-026-80085-8",
+  "journal": "Nature Communications",
+  "journal_group": "Nature",
+  "authors": [
+    "Yu Seby Chen",
+    "Maricela Garc\u00eda-Casta\u00f1eda",
+    "Rick B. Hu",
+    "Christine P. Diggle",
+    "Paul D. Allen",
+    "Filip Van Petegem"
+  ],
+  "pub_date": "2026-12-04T00:00:00+00:00",
+  "fetched_date": "2026-12-04T15:45:50.876414+00:00",
+  "abstract": "<p>Nature Communications, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80085-8\">doi:10.1038/s41467-026-80085-8</a></p>Mutations in the calcium channel RyR1 can cause malignant hyperthermia, a life-threatening reaction to anesthesia. Here, the authors uncover how a disease-causing mutation stabilizes the open state and how dantrolene and S107 modulate the channel through distinct mechanisms.",
+  "headline": "Scientists reveal how a drug blocks a faulty calcium channel that causes dangerous anesthesia reactions.",
+  "why_it_matters": "Malignant hyperthermia is a rare but potentially fatal condition where certain anesthetics trigger uncontrollable muscle contractions and dangerously high body temperature. Understanding how drugs like S107 can block the broken calcium channel offers hope for better treatments and safer anesthesia options for affected patients.",
+  "key_findings": [
+    "A genetic mutation in RyR1 (a calcium channel\u2014a protein gate that controls calcium flow into muscle cells) keeps the channel stuck in the 'open' position, causing calcium to leak out uncontrollably during anesthesia.",
+    "The drug S107 (a benzothiazepine compound) blocks the channel by sitting directly in its pore, like a cork in a bottle, breaking the channel's normal symmetry (its balanced structure).",
+    "S107 works through a different mechanism than dantrolene, another existing drug used to treat malignant hyperthermia, suggesting combination therapies could be more effective.",
+    "High-resolution imaging (cryo-EM, which freezes proteins and photographs them at near-atomic scale) revealed exactly where S107 binds and how it physically stops calcium from flowing through.",
+    "The study identifies why the disease-causing mutation is so dangerous by showing how it alters the channel's preferred structural state."
+  ],
+  "methods_snapshot": "Researchers used cryo-EM (cryo-electron microscopy\u2014a technique that freezes protein molecules and takes ultra-detailed pictures of their 3D structure) to visualize exactly how the S107 drug sits inside the faulty RyR1 channel. They studied both mutated channels from malignant hyperthermia patients and normal channels, comparing how the drug blocked each one.",
+  "glossary": [
+    {
+      "term": "RyR1 (ryanodine receptor 1)",
+      "definition": "A protein gate in muscle cell membranes that opens to release calcium, the chemical signal that triggers muscle contraction."
+    },
+    {
+      "term": "Malignant hyperthermia",
+      "definition": "A life-threatening genetic condition where certain anesthetics cause muscles to contract uncontrollably and body temperature to spike dangerously."
+    },
+    {
+      "term": "Calcium channel",
+      "definition": "A protein tunnel that allows calcium ions to pass through cell membranes, controlling muscle and nerve function."
+    },
+    {
+      "term": "Cryo-EM (cryo-electron microscopy)",
+      "definition": "A technique that freezes biological molecules at extremely low temperatures and photographs them with an electron microscope to reveal their precise 3D shape."
+    },
+    {
+      "term": "S107 (1,4-benzothiazepine)",
+      "definition": "A drug compound that blocks calcium leakage through faulty channels by physically plugging the channel pore."
+    },
+    {
+      "term": "Dantrolene",
+      "definition": "An existing drug used to treat malignant hyperthermia that works differently than S107 by affecting calcium storage rather than blocking the channel directly."
+    },
+    {
+      "term": "Pore",
+      "definition": "The central hole or tunnel through a channel protein where molecules like calcium pass through."
+    }
+  ],
+  "cancer_types": [],
+  "ml_angle": null,
+  "limitations": "This study focused on the RyR1 channel structure in a lab setting; it will require clinical trials to confirm whether S107 is safe and effective in actual patients. The research also examined specific mutations known to cause malignant hyperthermia, so findings may not apply to all genetic variations of the disease.",
+  "tags": [
+    "malignant hyperthermia",
+    "calcium channels",
+    "drug mechanism",
+    "cryo-EM",
+    "RyR1",
+    "anesthesia safety",
+    "structural biology",
+    "precision medicine"
+  ],
+  "study_type": "preclinical",
+  "impact_score": 4
+}

@@ -1,6 +1,29 @@
 {
-  "last_updated": "2026-12-03T08:50:38.305300+00:00",
+  "last_updated": "2026-12-04T15:45:50.876751+00:00",
   "papers": [
+    {
+      "id": "20261204_cryo_em_analysis_of_malignant_hypertherm",
+      "title": "Cryo-EM analysis of malignant hyperthermia RyR1 shows symmetry-breaking pore block by the 1,4-benzothiazepine S107",
+      "url": "https://www.nature.com/articles/s41467-026-80085-8",
+      "journal": "Nature Communications",
+      "pub_date": "2026-12-04T00:00:00+00:00",
+      "fetched_date": "2026-12-04T15:45:50.876414+00:00",
+      "headline": "Scientists reveal how a drug blocks a faulty calcium channel that causes dangerous anesthesia reactions.",
+      "cancer_types": [],
+      "tags": [
+        "malignant hyperthermia",
+        "calcium channels",
+        "drug mechanism",
+        "cryo-EM",
+        "RyR1",
+        "anesthesia safety",
+        "structural biology",
+        "precision medicine"
+      ],
+      "study_type": "preclinical",
+      "impact_score": 4,
+      "ml_angle": null
+    },
     {
       "id": "20261203_suv39h1_2_mediated_h3k9me3_restricts_erv",
       "title": "SUV39H1/2-mediated H3K9me3 restricts ERV-induced immune response in acute myeloid leukemia cells",
@@ -2130,30 +2153,6 @@
       "study_type": "imaging",
       "impact_score": 4,
       "ml_angle": "Machine learning algorithms analyzed thousands of medical images, tissue samples, and patient records simultaneously to identify subtle patterns that predict liver metastasis\u2014patterns too complex for doctors to spot manually."
-    },
-    {
-      "id": "20260903_induced_proximity_comes_of_age",
-      "title": "Induced proximity comes of age",
-      "url": "https://www.nature.com/articles/d41591-026-00045-z",
-      "journal": "Nature Medicine",
-      "pub_date": "2026-09-03T00:00:00+00:00",
-      "fetched_date": "2026-09-03T12:01:27.627630+00:00",
-      "headline": "New cancer drugs work by gluing proteins together instead of just blocking them.",
-      "cancer_types": [
-        "breast cancer"
-      ],
-      "tags": [
-        "PROTACs",
-        "protein degradation",
-        "breast cancer",
-        "immunotherapy",
-        "drug development",
-        "precision medicine",
-        "therapeutic innovation"
-      ],
-      "study_type": "review",
-      "impact_score": 4,
-      "ml_angle": null
     }
   ]
 }
