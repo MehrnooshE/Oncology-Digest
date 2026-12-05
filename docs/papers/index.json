@@ -1,6 +1,31 @@
 {
-  "last_updated": "2026-12-04T15:45:50.876751+00:00",
+  "last_updated": "2026-12-05T16:14:28.713214+00:00",
   "papers": [
+    {
+      "id": "20261205_aromatic_grafting_reprograms_rituximab_f",
+      "title": "Aromatic grafting reprograms rituximab for enhanced CD20 recognition and potent complement-driven tumor clearance",
+      "url": "https://www.nature.com/articles/s41467-026-80378-y",
+      "journal": "Nature Communications",
+      "pub_date": "2026-12-05T00:00:00+00:00",
+      "fetched_date": "2026-12-05T16:14:28.712899+00:00",
+      "headline": "Scientists upgrade a cancer drug to grip tumor cells more tightly and kill them faster.",
+      "cancer_types": [
+        "B-cell lymphoma",
+        "non-Hodgkin lymphoma"
+      ],
+      "tags": [
+        "antibody engineering",
+        "rituximab",
+        "lymphoma",
+        "complement activation",
+        "drug enhancement",
+        "immunotherapy",
+        "CD20 targeting"
+      ],
+      "study_type": "preclinical",
+      "impact_score": 4,
+      "ml_angle": null
+    },
     {
       "id": "20261204_cryo_em_analysis_of_malignant_hypertherm",
       "title": "Cryo-EM analysis of malignant hyperthermia RyR1 shows symmetry-breaking pore block by the 1,4-benzothiazepine S107",
@@ -2128,31 +2153,6 @@
       "study_type": "preclinical",
       "impact_score": 4,
       "ml_angle": null
-    },
-    {
-      "id": "20260904_multimodal_radiopathomics_model_predicts",
-      "title": "Multimodal radiopathomics model predicts postoperative metachronous liver metastasis in gastric cancer",
-      "url": "https://www.nature.com/articles/s41467-026-76382-x",
-      "journal": "Nature Communications",
-      "pub_date": "2026-09-04T00:00:00+00:00",
-      "fetched_date": "2026-09-04T12:03:19.257483+00:00",
-      "headline": "AI model predicts which gastric cancer patients will develop liver tumors after surgery.",
-      "cancer_types": [
-        "gastric cancer",
-        "stomach cancer"
-      ],
-      "tags": [
-        "gastric cancer",
-        "metastasis prediction",
-        "machine learning",
-        "precision medicine",
-        "immunotherapy",
-        "cancer imaging",
-        "prognosis"
-      ],
-      "study_type": "imaging",
-      "impact_score": 4,
-      "ml_angle": "Machine learning algorithms analyzed thousands of medical images, tissue samples, and patient records simultaneously to identify subtle patterns that predict liver metastasis\u2014patterns too complex for doctors to spot manually."
     }
   ]
 }
