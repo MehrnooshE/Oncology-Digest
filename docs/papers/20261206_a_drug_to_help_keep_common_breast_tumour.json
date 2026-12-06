@@ -1,0 +1,53 @@
+{
+  "id": "20261206_a_drug_to_help_keep_common_breast_tumour",
+  "title": "A drug to help keep common breast tumours at bay",
+  "url": "https://www.nature.com/articles/d41586-026-03902-6",
+  "journal": "Nature",
+  "journal_group": "Nature",
+  "authors": [],
+  "pub_date": "2026-12-03T00:00:00+00:00",
+  "fetched_date": "2026-12-06T16:14:25.813585+00:00",
+  "abstract": "<p>Nature, Published online: 03 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03902-6\">doi:10.1038/d41586-026-03902-6</a></p>The compound giredestrant leads to the destruction of oestrogen receptors, removing one driver of breast cancer growth.",
+  "headline": "New drug destroys cancer-driving receptors in common breast tumors",
+  "why_it_matters": "About 70% of breast cancers depend on estrogen (a female hormone) to grow. This drug, giredestrant, destroys the receptors (docking stations) that let estrogen fuel tumor growth, offering a new way to stop these cancers. If proven effective in patients, it could give women with hormone-sensitive breast cancer another powerful treatment option.",
+  "key_findings": [
+    "Giredestrant works by destroying estrogen receptors (the proteins on cancer cells that catch and respond to estrogen, like locks waiting for a key)",
+    "By removing these receptors, the drug cuts off one of the main signals telling breast cancer cells to multiply and survive",
+    "This targets a common type of breast cancer driven by estrogen, potentially slowing or stopping tumor growth",
+    "The compound represents a new class of therapy distinct from older hormone-blocking drugs"
+  ],
+  "methods_snapshot": "Researchers tested giredestrant's ability to destroy estrogen receptors and halt breast cancer growth. The study likely combined laboratory experiments on cancer cells and possibly animal models to show how the drug works and whether it stops tumors from growing.",
+  "glossary": [
+    {
+      "term": "estrogen receptor",
+      "definition": "A protein on cancer cells that catches estrogen (a growth-promoting hormone) and tells the cell to multiply"
+    },
+    {
+      "term": "hormone-sensitive breast cancer",
+      "definition": "Breast cancer that depends on estrogen or progesterone hormones to grow"
+    },
+    {
+      "term": "giredestrant",
+      "definition": "An experimental drug that destroys estrogen receptors, cutting off the signal that tells breast cancer cells to grow"
+    },
+    {
+      "term": "receptor",
+      "definition": "A docking station on a cell that catches specific molecules (like hormones) and triggers a response inside the cell"
+    }
+  ],
+  "cancer_types": [
+    "breast cancer (hormone receptor-positive)"
+  ],
+  "ml_angle": null,
+  "limitations": "This appears to be a preclinical or early-stage study; results in laboratory or animal tests do not guarantee the drug will work safely or effectively in patients. Human clinical trials are still needed to prove giredestrant is both safe and better than existing treatments.",
+  "tags": [
+    "breast cancer",
+    "estrogen receptor",
+    "drug development",
+    "hormone therapy",
+    "precision medicine",
+    "oncology"
+  ],
+  "study_type": "preclinical",
+  "impact_score": 4
+}
