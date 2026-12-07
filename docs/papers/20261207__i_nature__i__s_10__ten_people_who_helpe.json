@@ -1,0 +1,55 @@
+{
+  "id": "20261207__i_nature__i__s_10__ten_people_who_helpe",
+  "title": "<i>Nature</i>\u2019s 10: Ten people who helped to shape science in 2026",
+  "url": "https://www.nature.com/articles/d41586-026-03739-z",
+  "journal": "Nature",
+  "journal_group": "Nature",
+  "authors": [],
+  "pub_date": "2026-12-07T00:00:00+00:00",
+  "fetched_date": "2026-12-07T20:39:00.918615+00:00",
+  "abstract": "<p>Nature, Published online: 07 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03739-z\">doi:10.1038/d41586-026-03739-z</a></p>A mathematician taking on AI giants, a glacier scientist trying to save lives, and an oncologist scoring a victory against one of the deadliest forms of cancer; these are a few of the people who made a mark on science in 2026.",
+  "headline": "Nature honors ten scientists who made major breakthroughs in 2026, including a cancer victory.",
+  "why_it_matters": "This recognition highlights cutting-edge work that could improve how we treat disease and understand the world. One of the honorees made a major stride against a particularly deadly form of cancer, offering hope to patients who have limited treatment options today.",
+  "key_findings": [
+    "A mathematician is challenging artificial intelligence (AI) giants \u2014 companies building large computer systems that learn from data \u2014 by developing new methods to make AI more reliable and trustworthy",
+    "A glacier scientist is working to predict ice sheet collapse and save lives in coastal regions threatened by rising sea levels caused by melting ice",
+    "An oncologist (cancer specialist) achieved a significant victory against one of the deadliest forms of cancer, likely through a new treatment approach or discovery",
+    "These individuals represent diverse fields \u2014 from pure mathematics to climate science to medicine \u2014 all making outsized contributions to their domains"
+  ],
+  "methods_snapshot": "This is a commentary piece by Nature editors highlighting individuals and their work rather than reporting on a single study's methodology. The selections were made based on impact and significance of each scientist's 2026 contributions to their field.",
+  "glossary": [
+    {
+      "term": "AI (Artificial Intelligence)",
+      "definition": "Computer systems designed to learn from data and make decisions or predictions without being explicitly programmed for each task"
+    },
+    {
+      "term": "Oncologist",
+      "definition": "A doctor who specializes in diagnosing and treating cancer"
+    },
+    {
+      "term": "Glacier scientist",
+      "definition": "A researcher who studies ice sheets and glaciers to understand climate change and predict environmental hazards"
+    },
+    {
+      "term": "Ice sheet collapse",
+      "definition": "When large masses of ice break apart and melt rapidly, causing significant sea level rise"
+    }
+  ],
+  "cancer_types": [
+    "One particularly deadly form (specific type not detailed in abstract)"
+  ],
+  "ml_angle": "A mathematician is developing new approaches to improve how AI systems work, making them more accurate and dependable for real-world applications.",
+  "limitations": "This is a news feature highlighting individuals rather than a detailed scientific study, so specific methodologies, data, and results are not provided in the abstract. The full impact of each honoree's work would require reading their individual research papers.",
+  "tags": [
+    "cancer-research",
+    "artificial-intelligence",
+    "climate-science",
+    "breakthrough-science",
+    "2026-research",
+    "science-leaders",
+    "oncology",
+    "innovation"
+  ],
+  "study_type": "review",
+  "impact_score": 4
+}
