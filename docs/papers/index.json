@@ -1,6 +1,27 @@
 {
-  "last_updated": "2026-12-07T20:39:00.918875+00:00",
+  "last_updated": "2026-12-08T19:24:53.852341+00:00",
   "papers": [
+    {
+      "id": "20261208_ai_s_dangers_were_exposed_in_2026___but_",
+      "title": "AI\u2019s dangers were exposed in 2026 \u2014 but they are not inevitable",
+      "url": "https://www.nature.com/articles/d41586-026-03977-1",
+      "journal": "Nature",
+      "pub_date": "2026-12-08T00:00:00+00:00",
+      "fetched_date": "2026-12-08T19:24:53.852111+00:00",
+      "headline": "AI risks emerged in 2026 and need urgent global action to prevent harm.",
+      "cancer_types": [],
+      "tags": [
+        "artificial intelligence",
+        "AI safety",
+        "policy",
+        "risk management",
+        "science ethics",
+        "editorial"
+      ],
+      "study_type": "review",
+      "impact_score": 3,
+      "ml_angle": "The article discusses how machine learning systems (a type of AI that learns from data) are deployed in science and medicine, and argues that their risks can be managed through thoughtful oversight and design choices."
+    },
     {
       "id": "20261207__i_nature__i__s_10__ten_people_who_helpe",
       "title": "<i>Nature</i>\u2019s 10: Ten people who helped to shape science in 2026",
@@ -2125,30 +2146,6 @@
         "leukaemia",
         "protein-function",
         "tumour-suppression"
-      ],
-      "study_type": "preclinical",
-      "impact_score": 4,
-      "ml_angle": null
-    },
-    {
-      "id": "20260907_the_secret_life_of_a_cell_cycle_gatekeep",
-      "title": "The secret life of a cell-cycle gatekeeper of breast cancer",
-      "url": "https://www.nature.com/articles/d41586-026-02470-z",
-      "journal": "Nature",
-      "pub_date": "2026-09-07T00:00:00+00:00",
-      "fetched_date": "2026-09-07T13:24:25.225842+00:00",
-      "headline": "Scientists find why blocking cell division surprisingly strengthens estrogen-driven breast cancer growth.",
-      "cancer_types": [
-        "breast cancer"
-      ],
-      "tags": [
-        "Rb protein",
-        "breast cancer",
-        "estrogen receptor",
-        "cell cycle",
-        "drug resistance",
-        "combination therapy",
-        "precision medicine"
       ],
       "study_type": "preclinical",
       "impact_score": 4,
