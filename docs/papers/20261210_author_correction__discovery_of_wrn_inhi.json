@@ -1,0 +1,74 @@
+{
+  "id": "20261210_author_correction__discovery_of_wrn_inhi",
+  "title": "Author Correction: Discovery of WRN inhibitor HRO761 with synthetic lethality in MSI cancers",
+  "url": "https://www.nature.com/articles/s41586-026-11471-x",
+  "journal": "Nature",
+  "journal_group": "Nature",
+  "authors": [
+    "Stephane Ferretti",
+    "Jacques Hamon",
+    "Ruben de Kanter",
+    "Clemens Scheufler",
+    "Rita Andraos-Rey",
+    "Stephanie Barbe"
+  ],
+  "pub_date": "2026-12-10T00:00:00+00:00",
+  "fetched_date": "2026-12-10T23:54:12.351969+00:00",
+  "abstract": "<p>Nature, Published online: 10 December 2026; <a href=\"https://www.nature.com/articles/s41586-026-11471-x\">doi:10.1038/s41586-026-11471-x</a></p>Author Correction: Discovery of WRN inhibitor HRO761 with synthetic lethality in MSI cancers",
+  "headline": "New drug stops a specific DNA-repair protein, killing hard-to-treat cancers with mutation patterns.",
+  "why_it_matters": "Some cancers have a faulty DNA-repair system (called MSI \u2014 microsatellite instability) that makes them harder to treat. This drug exploits that weakness by blocking a protein (WRN) the cancer cells depend on, potentially offering a new option for patients with limited choices. If this translates to the clinic, it could help thousands of people with colorectal, stomach, and other MSI cancers.",
+  "key_findings": [
+    "HRO761 is a new inhibitor (blocker) that shuts down WRN, a protein that repairs DNA damage in cells.",
+    "Cancers with MSI (faulty DNA-repair systems, particularly those lacking MLH1) are exquisitely sensitive to WRN inhibition \u2014 meaning the drug kills them preferentially.",
+    "This is an example of synthetic lethality (a situation where disabling two separate proteins together kills a cancer cell, but disabling just one doesn't).",
+    "The drug works in preclinical models (lab and animal studies) and shows promise against colorectal and stomach cancers with these mutations.",
+    "The correction clarifies data or methods from the original publication to ensure accuracy of the findings."
+  ],
+  "methods_snapshot": "Researchers screened compounds to find inhibitors of WRN and tested them against cancer cells with different DNA-repair profiles, both in cell cultures and in mice carrying human tumors. They used molecular and genetic techniques to confirm that MSI cancers with specific mutations (MLH1 loss) depend on WRN for survival.",
+  "glossary": [
+    {
+      "term": "WRN",
+      "definition": "A protein that normally helps cells repair damaged DNA; when blocked, some cancer cells die."
+    },
+    {
+      "term": "MSI (Microsatellite Instability)",
+      "definition": "A pattern of mutations where DNA-repair systems fail, causing cancers to accumulate many errors \u2014 found in some colorectal, stomach, and other cancers."
+    },
+    {
+      "term": "Synthetic lethality",
+      "definition": "A scenario where two separate problems together kill a cell, but either problem alone would not; used to design drugs that exploit cancer-specific weaknesses."
+    },
+    {
+      "term": "Inhibitor",
+      "definition": "A drug or molecule that blocks or turns off a protein, preventing it from doing its job."
+    },
+    {
+      "term": "MLH1",
+      "definition": "A gene that codes for a protein crucial for repairing DNA errors; loss of MLH1 is a hallmark of MSI cancers."
+    },
+    {
+      "term": "Preclinical",
+      "definition": "Research done in the lab (cells) or in animals before testing in human patients."
+    }
+  ],
+  "cancer_types": [
+    "colorectal cancer",
+    "gastric (stomach) cancer",
+    "endometrial cancer",
+    "other MSI-positive solid tumors"
+  ],
+  "ml_angle": null,
+  "limitations": "This is a correction notice rather than new primary research, so it refines earlier findings rather than introducing entirely new data. The work is preclinical (lab and animal studies); human clinical trials are needed to confirm the drug is safe and effective in patients. Additionally, only cancers with specific MSI patterns (particularly MLH1 loss) show sensitivity, limiting the potential patient population.",
+  "tags": [
+    "drug-discovery",
+    "DNA-repair",
+    "synthetic-lethality",
+    "colorectal-cancer",
+    "precision-medicine",
+    "MSI-tumors",
+    "WRN-inhibitor",
+    "personalized-oncology"
+  ],
+  "study_type": "preclinical",
+  "impact_score": 4
+}

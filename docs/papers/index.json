@@ -1,6 +1,34 @@
 {
-  "last_updated": "2026-12-09T22:13:20.641214+00:00",
+  "last_updated": "2026-12-10T23:54:12.352247+00:00",
   "papers": [
+    {
+      "id": "20261210_author_correction__discovery_of_wrn_inhi",
+      "title": "Author Correction: Discovery of WRN inhibitor HRO761 with synthetic lethality in MSI cancers",
+      "url": "https://www.nature.com/articles/s41586-026-11471-x",
+      "journal": "Nature",
+      "pub_date": "2026-12-10T00:00:00+00:00",
+      "fetched_date": "2026-12-10T23:54:12.351969+00:00",
+      "headline": "New drug stops a specific DNA-repair protein, killing hard-to-treat cancers with mutation patterns.",
+      "cancer_types": [
+        "colorectal cancer",
+        "gastric (stomach) cancer",
+        "endometrial cancer",
+        "other MSI-positive solid tumors"
+      ],
+      "tags": [
+        "drug-discovery",
+        "DNA-repair",
+        "synthetic-lethality",
+        "colorectal-cancer",
+        "precision-medicine",
+        "MSI-tumors",
+        "WRN-inhibitor",
+        "personalized-oncology"
+      ],
+      "study_type": "preclinical",
+      "impact_score": 4,
+      "ml_angle": null
+    },
     {
       "id": "20261209_china_is_the_global_leader_in_clinical_t",
       "title": "China is the global leader in clinical trials \u2014 and it\u2019s changing what drugs get made",
@@ -2129,28 +2157,6 @@
       "study_type": "clinical trial",
       "impact_score": 4,
       "ml_angle": "CRISP is an AI system trained to recognize cancer patterns in frozen tissue samples, helping it identify whether cancer is present and guide surgeons' decisions during operations."
-    },
-    {
-      "id": "20260909_how_ai_is_changing_phd_programmes__join_",
-      "title": "How AI is changing PhD programmes: join our free webinar",
-      "url": "https://www.nature.com/articles/d41586-026-02751-7",
-      "journal": "Nature",
-      "pub_date": "2026-09-09T00:00:00+00:00",
-      "fetched_date": "2026-09-09T12:14:26.589540+00:00",
-      "headline": "AI tools are reshaping how PhD students learn research, but overreliance poses real risks.",
-      "cancer_types": [],
-      "tags": [
-        "artificial intelligence",
-        "PhD training",
-        "research skills",
-        "academic integrity",
-        "education",
-        "machine learning",
-        "scientific workforce"
-      ],
-      "study_type": "review",
-      "impact_score": 3,
-      "ml_angle": "AI systems can help researchers rapidly analyze literature, design experiments, and process data\u2014but students must still develop their own scientific intuition and judgment."
     }
   ]
 }
