@@ -1,6 +1,26 @@
 {
-  "last_updated": "2026-12-10T23:54:12.352247+00:00",
+  "last_updated": "2026-12-12T00:19:06.524154+00:00",
   "papers": [
+    {
+      "id": "20261212_three_maths_problems_ai_is_yet_to_crack_",
+      "title": "Three maths problems AI is yet to crack: \u2018twin primes\u2019, polynomials and well-behaved shapes",
+      "url": "https://www.nature.com/articles/d41586-026-03914-2",
+      "journal": "Nature",
+      "pub_date": "2026-12-11T00:00:00+00:00",
+      "fetched_date": "2026-12-12T00:19:06.523884+00:00",
+      "headline": "AI hits a wall: three famous math problems remain unsolved despite powerful computers.",
+      "cancer_types": [],
+      "tags": [
+        "artificial intelligence",
+        "mathematics",
+        "machine learning",
+        "unsolved problems",
+        "computational limits"
+      ],
+      "study_type": "review",
+      "impact_score": 2,
+      "ml_angle": "Researchers have deployed machine learning and neural networks to attack these math problems, but the AI tools\u2014despite winning against other mathematical challenges\u2014cannot find solutions to these three particular problems."
+    },
     {
       "id": "20261210_author_correction__discovery_of_wrn_inhi",
       "title": "Author Correction: Discovery of WRN inhibitor HRO761 with synthetic lethality in MSI cancers",
@@ -2132,31 +2152,6 @@
       "study_type": "preclinical",
       "impact_score": 4,
       "ml_angle": null
-    },
-    {
-      "id": "20260910_a_clinically_oriented_foundation_model_f",
-      "title": "A clinically-oriented foundation model for intraoperative pathology",
-      "url": "https://www.nature.com/articles/s41591-026-04703-0",
-      "journal": "Nature Medicine",
-      "pub_date": "2026-09-10T00:00:00+00:00",
-      "fetched_date": "2026-09-10T12:08:57.013709+00:00",
-      "headline": "AI tool helps surgeons identify cancer during operations with greater accuracy than existing methods.",
-      "cancer_types": [
-        "not specified in abstract"
-      ],
-      "tags": [
-        "surgical AI",
-        "cancer detection",
-        "intraoperative diagnosis",
-        "pathology",
-        "frozen sections",
-        "real-time diagnosis",
-        "machine learning",
-        "clinical validation"
-      ],
-      "study_type": "clinical trial",
-      "impact_score": 4,
-      "ml_angle": "CRISP is an AI system trained to recognize cancer patterns in frozen tissue samples, helping it identify whether cancer is present and guide surgeons' decisions during operations."
     }
   ]
 }

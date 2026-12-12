@@ -1,0 +1,52 @@
+{
+  "id": "20261212_three_maths_problems_ai_is_yet_to_crack_",
+  "title": "Three maths problems AI is yet to crack: \u2018twin primes\u2019, polynomials and well-behaved shapes",
+  "url": "https://www.nature.com/articles/d41586-026-03914-2",
+  "journal": "Nature",
+  "journal_group": "Nature",
+  "authors": [
+    "Davide Castelvecchi"
+  ],
+  "pub_date": "2026-12-11T00:00:00+00:00",
+  "fetched_date": "2026-12-12T00:19:06.523884+00:00",
+  "abstract": "<p>Nature, Published online: 11 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03914-2\">doi:10.1038/d41586-026-03914-2</a></p>Artificial intelligence has torn through some of the toughest problems in mathematics \u2014 but there will always be questions left to answer.",
+  "headline": "AI hits a wall: three famous math problems remain unsolved despite powerful computers.",
+  "why_it_matters": "This isn't directly about cancer, but the math problems discussed could eventually help us model how diseases spread or how drugs work in the body. The findings remind us that even our best artificial intelligence has real limits\u2014which matters for understanding what AI can and cannot do in medicine.",
+  "key_findings": [
+    "Twin primes (pairs of numbers like 3 and 5, or 11 and 13, that differ by 2) remain mathematically mysterious despite powerful AI attempts to solve them.",
+    "Polynomial problems (equations with terms like x\u00b2 or x\u00b3) resist even cutting-edge machine learning approaches, showing AI struggles with certain abstract math.",
+    "Questions about 'well-behaved shapes' in higher dimensions (mathematical objects in 4D, 5D, or more) remain unsolved even with AI assistance.",
+    "AI has successfully cracked many previously hard math problems, but some appear to need new types of human insight that computers haven't achieved yet."
+  ],
+  "methods_snapshot": "This is a review article summarizing the state of AI in mathematics research, not a traditional study. The author examined attempts by researchers worldwide to use artificial intelligence and machine learning to solve long-standing unsolved math problems.",
+  "glossary": [
+    {
+      "term": "Twin primes",
+      "definition": "Pairs of prime numbers (numbers only divisible by 1 and themselves) that are exactly 2 apart, like 11 and 13."
+    },
+    {
+      "term": "Polynomial",
+      "definition": "A mathematical equation containing variables raised to different powers, like x\u00b2 + 3x + 2."
+    },
+    {
+      "term": "Machine learning",
+      "definition": "A type of artificial intelligence that learns patterns from data rather than being programmed with explicit instructions."
+    },
+    {
+      "term": "Prime number",
+      "definition": "A whole number greater than 1 that can only be divided evenly by 1 and itself, like 2, 3, 5, 7, or 11."
+    }
+  ],
+  "cancer_types": [],
+  "ml_angle": "Researchers have deployed machine learning and neural networks to attack these math problems, but the AI tools\u2014despite winning against other mathematical challenges\u2014cannot find solutions to these three particular problems.",
+  "limitations": "This is an opinion/review piece, not experimental research, so it describes challenges rather than testing a specific hypothesis. The article reminds us that the absence of an AI solution doesn't mean these problems are unsolvable\u2014they may just require new mathematical insights humans haven't discovered yet.",
+  "tags": [
+    "artificial intelligence",
+    "mathematics",
+    "machine learning",
+    "unsolved problems",
+    "computational limits"
+  ],
+  "study_type": "review",
+  "impact_score": 2
+}
