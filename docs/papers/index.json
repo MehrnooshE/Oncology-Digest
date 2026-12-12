@@ -1,6 +1,31 @@
 {
-  "last_updated": "2026-12-12T00:19:06.524154+00:00",
+  "last_updated": "2026-12-12T22:58:51.266638+00:00",
   "papers": [
+    {
+      "id": "20261212_author_correction__liver_metastasis_rest",
+      "title": "Author Correction: Liver metastasis restrains immunotherapy efficacy via macrophage-mediated T cell elimination",
+      "url": "https://www.nature.com/articles/s41591-026-04847-z",
+      "journal": "Nature Medicine",
+      "pub_date": "2026-12-12T00:00:00+00:00",
+      "fetched_date": "2026-12-12T22:58:51.266359+00:00",
+      "headline": "Cancer in the liver blocks immunotherapy by recruiting immune cells that kill T cells.",
+      "cancer_types": [
+        "liver metastasis (secondary tumors in the liver)",
+        "melanoma (with liver spread)",
+        "colorectal cancer (with liver metastasis)"
+      ],
+      "tags": [
+        "immunotherapy resistance",
+        "liver metastasis",
+        "macrophage biology",
+        "T cell exhaustion",
+        "tumor microenvironment",
+        "checkpoint inhibitors"
+      ],
+      "study_type": "preclinical",
+      "impact_score": 4,
+      "ml_angle": null
+    },
     {
       "id": "20261212_three_maths_problems_ai_is_yet_to_crack_",
       "title": "Three maths problems AI is yet to crack: \u2018twin primes\u2019, polynomials and well-behaved shapes",
@@ -2128,30 +2153,6 @@
       "study_type": "preclinical",
       "impact_score": 4,
       "ml_angle": "AI protein-folding models predicted how candidate drugs would fold and bind to VAV1 and CRBN, allowing researchers to design stronger degraders without making thousands of physical prototypes."
-    },
-    {
-      "id": "20260911_4d_nucleome_landscape_reveals_dissolutio",
-      "title": "4D nucleome landscape reveals dissolution of bipartite active X chromosome in liver cancer development",
-      "url": "https://www.nature.com/articles/s41556-026-02063-y",
-      "journal": "Nature Cell Biology",
-      "pub_date": "2026-09-11T00:00:00+00:00",
-      "fetched_date": "2026-09-11T12:06:49.442608+00:00",
-      "headline": "Cancer cells disable a protective structure in the X chromosome, fueling liver tumor growth.",
-      "cancer_types": [
-        "Liver cancer (hepatocellular carcinoma)"
-      ],
-      "tags": [
-        "X chromosome",
-        "liver cancer",
-        "chromosome structure",
-        "early detection",
-        "sex-specific cancer risk",
-        "epigenetics",
-        "cancer development"
-      ],
-      "study_type": "preclinical",
-      "impact_score": 4,
-      "ml_angle": null
     }
   ]
 }

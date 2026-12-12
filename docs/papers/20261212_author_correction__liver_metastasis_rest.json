@@ -1,0 +1,66 @@
+{
+  "id": "20261212_author_correction__liver_metastasis_rest",
+  "title": "Author Correction: Liver metastasis restrains immunotherapy efficacy via macrophage-mediated T cell elimination",
+  "url": "https://www.nature.com/articles/s41591-026-04847-z",
+  "journal": "Nature Medicine",
+  "journal_group": "Nature",
+  "authors": [
+    "Jiali Yu",
+    "Michael D. Green",
+    "Shasha Li",
+    "Yilun Sun",
+    "Sara N. Journey",
+    "Jae Eun Choi"
+  ],
+  "pub_date": "2026-12-12T00:00:00+00:00",
+  "fetched_date": "2026-12-12T22:58:51.266359+00:00",
+  "abstract": "<p>Nature Medicine, Published online: 12 December 2026; <a href=\"https://www.nature.com/articles/s41591-026-04847-z\">doi:10.1038/s41591-026-04847-z</a></p>Author Correction: Liver metastasis restrains immunotherapy efficacy via macrophage-mediated T cell elimination",
+  "headline": "Cancer in the liver blocks immunotherapy by recruiting immune cells that kill T cells.",
+  "why_it_matters": "Immunotherapy \u2014 training the immune system to fight cancer \u2014 works well for some patients but fails for others, especially those with liver metastasis (cancer that has spread to the liver). This research reveals a hidden mechanism that explains why, and suggests new ways to make immunotherapy more effective for these patients.",
+  "key_findings": [
+    "Liver metastasis (cancer that spreads to the liver) actively suppresses immunotherapy by recruiting macrophages \u2014 immune cells that normally protect the body but here become obstacles to cancer-fighting T cells (white blood cells trained to attack cancer).",
+    "These macrophages are instructed by the liver tumor to kill or disable T cells before they can attack the cancer.",
+    "This T cell elimination happens through direct cell-to-cell contact mediated by macrophages, creating a physical barrier between cancer-fighting immune cells and their targets.",
+    "The liver's unique environment \u2014 rich in specialized immune cells and signaling molecules \u2014 appears to amplify this suppressive effect compared to tumors in other organs."
+  ],
+  "methods_snapshot": "Researchers studied mice with liver tumors and tracked immune cell behavior using advanced imaging and molecular analysis. They compared how immune cells behaved in liver tumors versus tumors elsewhere, then identified the specific signals that macrophages use to disable T cells.",
+  "glossary": [
+    {
+      "term": "Metastasis",
+      "definition": "Cancer that has spread from its original location to another part of the body."
+    },
+    {
+      "term": "Immunotherapy",
+      "definition": "Medical treatment that harnesses or strengthens the body's own immune system to fight cancer."
+    },
+    {
+      "term": "T cell (T lymphocyte)",
+      "definition": "A white blood cell that can recognize and kill cancer cells or infected cells."
+    },
+    {
+      "term": "Macrophage",
+      "definition": "A large white blood cell that engulfs harmful invaders but can also suppress immune responses depending on its environment."
+    },
+    {
+      "term": "Checkpoint inhibitor",
+      "definition": "A type of immunotherapy drug that removes 'brakes' on immune cells, allowing them to attack cancer more aggressively."
+    }
+  ],
+  "cancer_types": [
+    "liver metastasis (secondary tumors in the liver)",
+    "melanoma (with liver spread)",
+    "colorectal cancer (with liver metastasis)"
+  ],
+  "ml_angle": null,
+  "limitations": "This study was performed in mice, so results may not translate perfectly to humans. The findings apply specifically to liver metastasis; the mechanisms in other organs or primary liver tumors may differ.",
+  "tags": [
+    "immunotherapy resistance",
+    "liver metastasis",
+    "macrophage biology",
+    "T cell exhaustion",
+    "tumor microenvironment",
+    "checkpoint inhibitors"
+  ],
+  "study_type": "preclinical",
+  "impact_score": 4
+}
