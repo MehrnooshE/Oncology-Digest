@@ -1,6 +1,30 @@
 {
-  "last_updated": "2026-12-12T22:58:51.266638+00:00",
+  "last_updated": "2026-12-13T22:43:12.226184+00:00",
   "papers": [
+    {
+      "id": "20261213_a_synthetic_platform_for_systematic_acyl",
+      "title": "A Synthetic Platform for Systematic Acyl-Group Remodeling to Optimize Terpenoid Bioactivity",
+      "url": "https://www.nature.com/articles/s41467-026-80222-3",
+      "journal": "Nature Communications",
+      "pub_date": "2026-12-13T00:00:00+00:00",
+      "fetched_date": "2026-12-13T22:43:12.225849+00:00",
+      "headline": "Scientists redesigned a natural cancer-fighting molecule to make it nine times more powerful.",
+      "cancer_types": [
+        "Various cancer cell lines tested in culture (specific types not detailed in abstract)"
+      ],
+      "tags": [
+        "drug-design",
+        "natural-products",
+        "cancer-therapy",
+        "chemical-optimization",
+        "HIV-latency",
+        "synthetic-biology",
+        "structure-activity"
+      ],
+      "study_type": "preclinical",
+      "impact_score": 4,
+      "ml_angle": null
+    },
     {
       "id": "20261212_author_correction__liver_metastasis_rest",
       "title": "Author Correction: Liver metastasis restrains immunotherapy efficacy via macrophage-mediated T cell elimination",
@@ -2127,32 +2151,6 @@
       "study_type": "computational",
       "impact_score": 3,
       "ml_angle": "Machine learning integrated multiple types of patient data to identify patterns predicting immunotherapy response better than traditional single-measure approaches."
-    },
-    {
-      "id": "20260912_leveraging_high_throughput_proteomics_an",
-      "title": "Leveraging high-throughput proteomics and AI-based protein folding to accelerate VAV1 molecular glue discovery",
-      "url": "https://www.nature.com/articles/s41467-026-77657-z",
-      "journal": "Nature Communications",
-      "pub_date": "2026-09-12T00:00:00+00:00",
-      "fetched_date": "2026-09-12T11:32:56.482420+00:00",
-      "headline": "Scientists design new drugs that destroy a leukemia-linked protein by hijacking the cell's cleanup system.",
-      "cancer_types": [
-        "leukemia",
-        "autoimmune-associated cancers"
-      ],
-      "tags": [
-        "protein degradation",
-        "molecular glue",
-        "leukemia",
-        "AI drug design",
-        "AlphaFold",
-        "proteomics",
-        "precision medicine",
-        "CRBN"
-      ],
-      "study_type": "preclinical",
-      "impact_score": 4,
-      "ml_angle": "AI protein-folding models predicted how candidate drugs would fold and bind to VAV1 and CRBN, allowing researchers to design stronger degraders without making thousands of physical prototypes."
     }
   ]
 }
