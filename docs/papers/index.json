@@ -1,6 +1,31 @@
 {
-  "last_updated": "2026-12-13T22:43:12.226184+00:00",
+  "last_updated": "2026-12-15T03:23:14.640362+00:00",
   "papers": [
+    {
+      "id": "20261215_author_correction__slc2a1_sup____sup__tu",
+      "title": "Author Correction: SLC2A1<sup>+</sup> tumour-associated macrophages spatially control CD8<sup>+</sup> T cell function and drive resistance to immunotherapy in non-small-cell lung cancer",
+      "url": "https://www.nature.com/articles/s41556-026-02186-2",
+      "journal": "Nature Cell Biology",
+      "pub_date": "2026-12-14T00:00:00+00:00",
+      "fetched_date": "2026-12-15T03:23:14.640057+00:00",
+      "headline": "Special immune cells help tumors hide from cancer-fighting T cells, blocking immunotherapy.",
+      "cancer_types": [
+        "non-small-cell lung cancer"
+      ],
+      "tags": [
+        "immunotherapy resistance",
+        "macrophages",
+        "T cell dysfunction",
+        "lung cancer",
+        "tumor microenvironment",
+        "glucose metabolism",
+        "checkpoint inhibitors",
+        "cellular communication"
+      ],
+      "study_type": "preclinical",
+      "impact_score": 4,
+      "ml_angle": null
+    },
     {
       "id": "20261213_a_synthetic_platform_for_systematic_acyl",
       "title": "A Synthetic Platform for Systematic Acyl-Group Remodeling to Optimize Terpenoid Bioactivity",
@@ -2126,31 +2151,6 @@
       "study_type": "multi-omics",
       "impact_score": 4,
       "ml_angle": null
-    },
-    {
-      "id": "20260913_a_multimodal_murmuration_for_immunothera",
-      "title": "A multimodal murmuration for immunotherapy",
-      "url": "https://www.nature.com/articles/s41591-026-04587-0",
-      "journal": "Nature Medicine",
-      "pub_date": "2026-09-13T00:00:00+00:00",
-      "fetched_date": "2026-09-13T12:38:46.230301+00:00",
-      "headline": "Combining multiple patient data types predicts which cancer patients benefit from immunotherapy.",
-      "cancer_types": [
-        "not specified in abstract"
-      ],
-      "tags": [
-        "immunotherapy",
-        "precision medicine",
-        "biomarkers",
-        "machine learning",
-        "treatment prediction",
-        "cancer",
-        "multimodal data",
-        "personalized medicine"
-      ],
-      "study_type": "computational",
-      "impact_score": 3,
-      "ml_angle": "Machine learning integrated multiple types of patient data to identify patterns predicting immunotherapy response better than traditional single-measure approaches."
     }
   ]
 }

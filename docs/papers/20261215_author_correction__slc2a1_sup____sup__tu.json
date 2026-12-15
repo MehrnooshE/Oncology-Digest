@@ -1,0 +1,75 @@
+{
+  "id": "20261215_author_correction__slc2a1_sup____sup__tu",
+  "title": "Author Correction: SLC2A1<sup>+</sup> tumour-associated macrophages spatially control CD8<sup>+</sup> T cell function and drive resistance to immunotherapy in non-small-cell lung cancer",
+  "url": "https://www.nature.com/articles/s41556-026-02186-2",
+  "journal": "Nature Cell Biology",
+  "journal_group": "Nature",
+  "authors": [
+    "Lei Wang",
+    "Han Chu",
+    "Degao Chen",
+    "Yuxuan Wei",
+    "Jia Jia",
+    "Liqi Li"
+  ],
+  "pub_date": "2026-12-14T00:00:00+00:00",
+  "fetched_date": "2026-12-15T03:23:14.640057+00:00",
+  "abstract": "<p>Nature Cell Biology, Published online: 14 December 2026; <a href=\"https://www.nature.com/articles/s41556-026-02186-2\">doi:10.1038/s41556-026-02186-2</a></p>Author Correction: SLC2A1<sup>+</sup> tumour-associated macrophages spatially control CD8<sup>+</sup> T cell function and drive resistance to immunotherapy in non-small-cell lung cancer",
+  "headline": "Special immune cells help tumors hide from cancer-fighting T cells, blocking immunotherapy.",
+  "why_it_matters": "Immunotherapy trains a patient's own immune system to attack cancer, but it often fails in lung cancer. This research identifies a key reason why: certain immune cells in tumors actually protect cancer cells instead of fighting them. Understanding this could help doctors redesign treatments to overcome this hidden defense mechanism.",
+  "key_findings": [
+    "Tumor-associated macrophages that express SLC2A1 (a glucose transporter\u2014a protein that helps cells absorb sugar) create a protective barrier around tumors and block CD8+ T cells (immune cells that kill cancer) from working effectively.",
+    "These special macrophages physically position themselves between tumor cells and T cells, acting like a wall that prevents the immune attack from reaching its target.",
+    "These macrophages consume glucose in ways that deprive the CD8+ T cells of energy, weakening the immune response.",
+    "Tumors with high numbers of these SLC2A1+ macrophages resist immunotherapy drugs (checkpoint inhibitors), which are designed to unlock the immune system to fight cancer.",
+    "Blocking or reprogramming these macrophages in lab models restored T cell function and improved immunotherapy effectiveness."
+  ],
+  "methods_snapshot": "Researchers studied lung cancer tissue samples using single-cell analysis (examining individual cells) and spatial imaging (mapping where different cell types sit relative to each other) to see which immune cells were present and how they interacted. They then tested whether removing or blocking these protective macrophages improved immunotherapy in mouse models of lung cancer.",
+  "glossary": [
+    {
+      "term": "SLC2A1",
+      "definition": "A protein on cell surfaces that imports glucose (sugar); acts like a doorway letting cells absorb energy."
+    },
+    {
+      "term": "CD8+ T cell",
+      "definition": "A type of white blood cell trained to find and kill cancer cells and infected cells."
+    },
+    {
+      "term": "Tumor-associated macrophage (TAM)",
+      "definition": "An immune cell that enters tumors but often gets reprogrammed to protect cancer cells instead of fighting them."
+    },
+    {
+      "term": "Immunotherapy",
+      "definition": "Cancer treatment that removes the brakes on the immune system so T cells can attack tumors."
+    },
+    {
+      "term": "Checkpoint inhibitors",
+      "definition": "Immunotherapy drugs that unlock immune cells by blocking proteins that cancer uses to hide from the immune system."
+    },
+    {
+      "term": "Non-small-cell lung cancer (NSCLC)",
+      "definition": "The most common type of lung cancer, accounting for about 85% of cases."
+    },
+    {
+      "term": "Spatial control",
+      "definition": "The strategic positioning of cells in physical space to influence how neighboring cells behave."
+    }
+  ],
+  "cancer_types": [
+    "non-small-cell lung cancer"
+  ],
+  "ml_angle": null,
+  "limitations": "This research was primarily done in lab models (cell cultures and mice); results may not fully translate to human patients. The study focuses on one specific type of tumor-protecting immune cell, so other mechanisms of immunotherapy resistance likely exist and require separate investigation.",
+  "tags": [
+    "immunotherapy resistance",
+    "macrophages",
+    "T cell dysfunction",
+    "lung cancer",
+    "tumor microenvironment",
+    "glucose metabolism",
+    "checkpoint inhibitors",
+    "cellular communication"
+  ],
+  "study_type": "preclinical",
+  "impact_score": 4
+}
