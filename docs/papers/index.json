@@ -1,6 +1,31 @@
 {
-  "last_updated": "2026-12-16T02:52:06.473029+00:00",
+  "last_updated": "2026-12-16T17:51:27.758114+00:00",
   "papers": [
+    {
+      "id": "20261216_a_mysterious_mutational_signature_in_hum",
+      "title": "A mysterious mutational signature in humans arises from resolving DNA damage",
+      "url": "https://www.nature.com/articles/d41586-026-03936-w",
+      "journal": "Nature",
+      "pub_date": "2026-12-16T00:00:00+00:00",
+      "fetched_date": "2026-12-16T17:51:27.757769+00:00",
+      "headline": "Scientists discovered why a common cancer mutation pattern forms in human cells.",
+      "cancer_types": [
+        "multiple cancer types (not specified in abstract)"
+      ],
+      "tags": [
+        "mutation",
+        "DNA damage",
+        "cancer genomics",
+        "mathematical modeling",
+        "SBS5",
+        "computational biology",
+        "collateral mutagenesis",
+        "precision medicine"
+      ],
+      "study_type": "computational",
+      "impact_score": 4,
+      "ml_angle": "The researchers used a mathematical model (computational approach) to predict mutation patterns and validate them against real genetic data, similar to how AI learns patterns from examples."
+    },
     {
       "id": "20261216_author_correction__limit_is_an_immunogen",
       "title": "Author Correction: LIMIT is an immunogenic lncRNA in cancer immunity and immunotherapy",
@@ -2125,32 +2150,6 @@
         "prospective-study"
       ],
       "study_type": "clinical trial",
-      "impact_score": 4,
-      "ml_angle": null
-    },
-    {
-      "id": "20260915_viral_mimicry_escape_as_a_necessary_feat",
-      "title": "Viral mimicry escape as a necessary feature of malignant transformation",
-      "url": "https://www.nature.com/articles/s41568-026-00977-1",
-      "journal": "Nature Reviews Cancer",
-      "pub_date": "2026-09-15T00:00:00+00:00",
-      "fetched_date": "2026-09-15T12:34:03.281802+00:00",
-      "headline": "Cancer cells escape our immune system by silencing alarm signals that would normally alert defenses.",
-      "cancer_types": [
-        "general cancer biology",
-        "multiple solid tumors"
-      ],
-      "tags": [
-        "immune-evasion",
-        "epigenetics",
-        "tumor-evolution",
-        "immunotherapy",
-        "viral-mimicry",
-        "innate-immunity",
-        "therapeutic-target",
-        "cancer-biology"
-      ],
-      "study_type": "review",
       "impact_score": 4,
       "ml_angle": null
     }
