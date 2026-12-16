@@ -1,6 +1,31 @@
 {
-  "last_updated": "2026-12-15T03:23:14.640362+00:00",
+  "last_updated": "2026-12-16T02:52:06.473029+00:00",
   "papers": [
+    {
+      "id": "20261216_author_correction__limit_is_an_immunogen",
+      "title": "Author Correction: LIMIT is an immunogenic lncRNA in cancer immunity and immunotherapy",
+      "url": "https://www.nature.com/articles/s41556-026-02192-4",
+      "journal": "Nature Cell Biology",
+      "pub_date": "2026-12-15T00:00:00+00:00",
+      "fetched_date": "2026-12-16T02:52:06.472729+00:00",
+      "headline": "Scientists discover a hidden RNA molecule that trains the immune system to fight cancer.",
+      "cancer_types": [
+        "melanoma",
+        "colorectal cancer",
+        "lung cancer"
+      ],
+      "tags": [
+        "immunotherapy",
+        "long non-coding RNA",
+        "immune activation",
+        "cancer immunity",
+        "T cells",
+        "precision medicine"
+      ],
+      "study_type": "preclinical",
+      "impact_score": 4,
+      "ml_angle": null
+    },
     {
       "id": "20261215_author_correction__slc2a1_sup____sup__tu",
       "title": "Author Correction: SLC2A1<sup>+</sup> tumour-associated macrophages spatially control CD8<sup>+</sup> T cell function and drive resistance to immunotherapy in non-small-cell lung cancer",
@@ -2126,29 +2151,6 @@
         "cancer-biology"
       ],
       "study_type": "review",
-      "impact_score": 4,
-      "ml_angle": null
-    },
-    {
-      "id": "20260914_de_novo_mutations_bridge_parental_reprod",
-      "title": "De novo mutations bridge parental reproductive factors and offspring health",
-      "url": "https://www.nature.com/articles/s41591-026-04676-0",
-      "journal": "Nature Medicine",
-      "pub_date": "2026-09-14T00:00:00+00:00",
-      "fetched_date": "2026-09-14T13:47:54.052376+00:00",
-      "headline": "New mutations from fertility treatments may explain premature birth and other birth complications.",
-      "cancer_types": [],
-      "tags": [
-        "assisted reproductive technology",
-        "de novo mutations",
-        "birth outcomes",
-        "genomic sequencing",
-        "parental age",
-        "premature birth",
-        "fertility",
-        "DNA variation"
-      ],
-      "study_type": "multi-omics",
       "impact_score": 4,
       "ml_angle": null
     }

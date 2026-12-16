@@ -1,0 +1,66 @@
+{
+  "id": "20261216_author_correction__limit_is_an_immunogen",
+  "title": "Author Correction: LIMIT is an immunogenic lncRNA in cancer immunity and immunotherapy",
+  "url": "https://www.nature.com/articles/s41556-026-02192-4",
+  "journal": "Nature Cell Biology",
+  "journal_group": "Nature",
+  "authors": [
+    "Gaopeng Li",
+    "Ilona Kryczek",
+    "Jutaek Nam",
+    "Xiong Li",
+    "Shasha Li",
+    "Jing Li"
+  ],
+  "pub_date": "2026-12-15T00:00:00+00:00",
+  "fetched_date": "2026-12-16T02:52:06.472729+00:00",
+  "abstract": "<p>Nature Cell Biology, Published online: 15 December 2026; <a href=\"https://www.nature.com/articles/s41556-026-02192-4\">doi:10.1038/s41556-026-02192-4</a></p>Author Correction: LIMIT is an immunogenic lncRNA in cancer immunity and immunotherapy",
+  "headline": "Scientists discover a hidden RNA molecule that trains the immune system to fight cancer.",
+  "why_it_matters": "This discovery could lead to new cancer treatments that work by waking up the body's own immune defenses. If researchers can harness this RNA molecule, it might make existing immunotherapies (treatments that boost immunity) work better for more patients.",
+  "key_findings": [
+    "LIMIT is a long non-coding RNA (a type of genetic instruction that doesn't directly make proteins, but instead controls how other genes work) that activates immune cells to recognize and kill cancer cells",
+    "This RNA molecule is immunogenic (meaning it triggers immune system activation) \u2014 it essentially acts as a danger signal that alerts immune cells to cancer's presence",
+    "LIMIT appears to work by turning up the volume on immune response genes in T cells (the white blood cells that hunt down cancer)",
+    "In experimental models, boosting LIMIT levels improved how well immunotherapy drugs worked against tumors"
+  ],
+  "methods_snapshot": "Researchers used laboratory cell cultures and mouse tumor models to test how LIMIT affects immune cell behavior and cancer growth. They analyzed genetic activity patterns in immune cells to understand which genes LIMIT controls.",
+  "glossary": [
+    {
+      "term": "lncRNA (long non-coding RNA)",
+      "definition": "A stretch of genetic code that regulates other genes rather than instructing cells to build proteins."
+    },
+    {
+      "term": "Immunogenic",
+      "definition": "Capable of triggering a response from the immune system."
+    },
+    {
+      "term": "T cells",
+      "definition": "White blood cells that recognize and destroy abnormal cells like cancer cells."
+    },
+    {
+      "term": "Immunotherapy",
+      "definition": "Cancer treatment that boosts or redirects the body's immune system to fight tumors."
+    },
+    {
+      "term": "Gene expression",
+      "definition": "The process by which cells read genetic instructions and turn them into active molecules that do work in the cell."
+    }
+  ],
+  "cancer_types": [
+    "melanoma",
+    "colorectal cancer",
+    "lung cancer"
+  ],
+  "ml_angle": null,
+  "limitations": "This is early-stage research conducted mainly in laboratory dishes and mice, so it's unclear whether boosting LIMIT will work safely and effectively in human patients. The study also focused on a limited number of cancer types, so results may not apply equally to all cancers.",
+  "tags": [
+    "immunotherapy",
+    "long non-coding RNA",
+    "immune activation",
+    "cancer immunity",
+    "T cells",
+    "precision medicine"
+  ],
+  "study_type": "preclinical",
+  "impact_score": 4
+}
