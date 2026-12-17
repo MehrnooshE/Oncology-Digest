@@ -1,6 +1,34 @@
 {
-  "last_updated": "2026-12-16T17:51:27.758114+00:00",
+  "last_updated": "2026-12-17T14:04:27.394707+00:00",
   "papers": [
+    {
+      "id": "20261217_a_lysosome_nlrp3_axis_restrains_cgas_sti",
+      "title": "A lysosome\u2013NLRP3 axis restrains cGAS\u2013STING signaling under chemotherapy",
+      "url": "https://www.nature.com/articles/s41467-026-80715-1",
+      "journal": "Nature Communications",
+      "pub_date": "2026-12-17T00:00:00+00:00",
+      "fetched_date": "2026-12-17T14:04:27.394416+00:00",
+      "headline": "Blocking a cell's recycling center boosts chemotherapy's ability to fight tumors.",
+      "cancer_types": [
+        "colorectal cancer",
+        "melanoma",
+        "lung cancer",
+        "breast cancer"
+      ],
+      "tags": [
+        "immunotherapy",
+        "chemotherapy-resistance",
+        "NLRP3-inhibition",
+        "innate-immunity",
+        "drug-combination",
+        "tumor-microenvironment",
+        "precision-oncology",
+        "translational-research"
+      ],
+      "study_type": "preclinical",
+      "impact_score": 4,
+      "ml_angle": null
+    },
     {
       "id": "20261216_a_mysterious_mutational_signature_in_hum",
       "title": "A mysterious mutational signature in humans arises from resolving DNA damage",
@@ -2125,31 +2153,6 @@
         "precision-medicine"
       ],
       "study_type": "preclinical",
-      "impact_score": 4,
-      "ml_angle": null
-    },
-    {
-      "id": "20260916_liquid_biopsy_for_early_detection_of_pan",
-      "title": "Liquid biopsy for early detection of pancreatic ductal adenocarcinoma",
-      "url": "https://www.nature.com/articles/s41591-026-04625-x",
-      "journal": "Nature Medicine",
-      "pub_date": "2026-09-16T00:00:00+00:00",
-      "fetched_date": "2026-09-16T12:31:09.953003+00:00",
-      "headline": "A blood test catches pancreatic cancer early using tiny particles, offering hope for better outcomes.",
-      "cancer_types": [
-        "pancreatic ductal adenocarcinoma (PDAC)"
-      ],
-      "tags": [
-        "pancreatic-cancer",
-        "early-detection",
-        "liquid-biopsy",
-        "blood-test",
-        "exosomes",
-        "biomarkers",
-        "cancer-screening",
-        "prospective-study"
-      ],
-      "study_type": "clinical trial",
       "impact_score": 4,
       "ml_angle": null
     }

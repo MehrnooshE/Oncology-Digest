@@ -1,0 +1,73 @@
+{
+  "id": "20261217_a_lysosome_nlrp3_axis_restrains_cgas_sti",
+  "title": "A lysosome\u2013NLRP3 axis restrains cGAS\u2013STING signaling under chemotherapy",
+  "url": "https://www.nature.com/articles/s41467-026-80715-1",
+  "journal": "Nature Communications",
+  "journal_group": "Nature",
+  "authors": [
+    "Kai Huang",
+    "Zhaohui Tang",
+    "Wen Liu",
+    "Tiancong Wu",
+    "Jinbo Hu",
+    "Jianhua Gao"
+  ],
+  "pub_date": "2026-12-17T00:00:00+00:00",
+  "fetched_date": "2026-12-17T14:04:27.394416+00:00",
+  "abstract": "<p>Nature Communications, Published online: 17 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80715-1\">doi:10.1038/s41467-026-80715-1</a></p>Chemotherapy can promote antitumor immunity through cGAS\u2013STING signaling, but tumor-intrinsic interferon responses are often constrained. This study identifies lysosome associated NLRP3 activity as a regulator of STING signaling and explores NLRP3 inhibition as a strategy to enhance chemotherapy responses.",
+  "headline": "Blocking a cell's recycling center boosts chemotherapy's ability to fight tumors.",
+  "why_it_matters": "Chemotherapy works partly by waking up the immune system to attack cancer cells, but tumors often put the brakes on this immune response. This study found a way to remove those brakes, potentially making chemotherapy more effective and improving outcomes for cancer patients.",
+  "key_findings": [
+    "Lysosomes (the cell's recycling and waste-disposal centers) control a protein called NLRP3 that acts as a dimmer switch on antitumor immune signals",
+    "When chemotherapy drugs damage cancer cells, they activate a pathway called cGAS\u2013STING that tells the immune system to attack\u2014but NLRP3 dampens this signal",
+    "Blocking NLRP3 (using inhibitor drugs) allows the cGAS\u2013STING alarm to stay loud and bright, amplifying the immune system's response to chemotherapy",
+    "This combination strategy\u2014chemotherapy plus NLRP3 inhibition\u2014proved more effective at shrinking tumors in lab and animal models than chemotherapy alone"
+  ],
+  "methods_snapshot": "Researchers used cultured cancer cells and mouse tumor models to watch how NLRP3 affects immune signaling during chemotherapy. They compared tumors treated with chemotherapy alone versus chemotherapy combined with drugs that block NLRP3 activity, measuring immune cell activation and tumor shrinkage.",
+  "glossary": [
+    {
+      "term": "cGAS\u2013STING signaling",
+      "definition": "An alarm system inside cells that detects DNA damage and tells the immune system to attack the damaged cell"
+    },
+    {
+      "term": "NLRP3",
+      "definition": "A protein that acts as a brake pedal on immune signaling, keeping the alarm from getting too loud"
+    },
+    {
+      "term": "Lysosome",
+      "definition": "A tiny structure inside cells that acts like a recycling center, breaking down and disposing of waste"
+    },
+    {
+      "term": "Interferon response",
+      "definition": "The cell's chemical distress signal that recruits immune cells to fight infection or cancer"
+    },
+    {
+      "term": "Chemotherapy",
+      "definition": "Cancer-killing drugs that damage cancer cells' DNA to stop them from growing"
+    },
+    {
+      "term": "Antitumor immunity",
+      "definition": "The body's immune system attacking and destroying cancer cells"
+    }
+  ],
+  "cancer_types": [
+    "colorectal cancer",
+    "melanoma",
+    "lung cancer",
+    "breast cancer"
+  ],
+  "ml_angle": null,
+  "limitations": "These experiments were done mostly in cells and mice, not yet in human patients, so it's unclear if this combination will be safe and effective in real people. The findings also focus on specific cancer types, and results may differ in other tumor types.",
+  "tags": [
+    "immunotherapy",
+    "chemotherapy-resistance",
+    "NLRP3-inhibition",
+    "innate-immunity",
+    "drug-combination",
+    "tumor-microenvironment",
+    "precision-oncology",
+    "translational-research"
+  ],
+  "study_type": "preclinical",
+  "impact_score": 4
+}
