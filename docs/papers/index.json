@@ -1,6 +1,32 @@
 {
-  "last_updated": "2026-12-17T14:04:27.394707+00:00",
+  "last_updated": "2026-12-18T13:43:14.015428+00:00",
   "papers": [
+    {
+      "id": "20261218_estrogens_increase_efferocytosis_of_canc",
+      "title": "Estrogens increase efferocytosis of cancer cells by macrophages to establish an immunosuppressive tumor microenvironment",
+      "url": "https://www.nature.com/articles/s41467-026-80271-8",
+      "journal": "Nature Communications",
+      "pub_date": "2026-12-18T00:00:00+00:00",
+      "fetched_date": "2026-12-18T13:43:14.015160+00:00",
+      "headline": "Female hormones help tumors hide from immune cells by changing how macrophages work",
+      "cancer_types": [
+        "breast cancer",
+        "other hormone-sensitive tumors"
+      ],
+      "tags": [
+        "estrogen",
+        "immunotherapy",
+        "macrophages",
+        "breast-cancer",
+        "tumor-microenvironment",
+        "interferon-signaling",
+        "sex-hormones",
+        "immune-evasion"
+      ],
+      "study_type": "preclinical",
+      "impact_score": 4,
+      "ml_angle": null
+    },
     {
       "id": "20261217_a_lysosome_nlrp3_axis_restrains_cgas_sti",
       "title": "A lysosome\u2013NLRP3 axis restrains cGAS\u2013STING signaling under chemotherapy",
@@ -2125,32 +2151,6 @@
         "preclinical",
         "longitudinal",
         "systems biology"
-      ],
-      "study_type": "preclinical",
-      "impact_score": 4,
-      "ml_angle": null
-    },
-    {
-      "id": "20260917_levetiracetam_therapeutically_targets_ga",
-      "title": "Levetiracetam therapeutically targets GABAergic synapses in diffuse midline glioma",
-      "url": "https://www.nature.com/articles/s41591-026-04646-6",
-      "journal": "Nature Medicine",
-      "pub_date": "2026-09-17T00:00:00+00:00",
-      "fetched_date": "2026-09-17T12:31:01.484879+00:00",
-      "headline": "Common seizure drug slows brain tumor growth in children with midline glioma.",
-      "cancer_types": [
-        "diffuse midline glioma",
-        "high-grade glioma"
-      ],
-      "tags": [
-        "brain-cancer",
-        "pediatric-oncology",
-        "drug-repurposing",
-        "glioma",
-        "levetiracetam",
-        "mechanism-of-action",
-        "survival",
-        "precision-medicine"
       ],
       "study_type": "preclinical",
       "impact_score": 4,

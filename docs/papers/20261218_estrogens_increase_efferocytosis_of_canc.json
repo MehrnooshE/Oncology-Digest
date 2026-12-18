@@ -1,0 +1,75 @@
+{
+  "id": "20261218_estrogens_increase_efferocytosis_of_canc",
+  "title": "Estrogens increase efferocytosis of cancer cells by macrophages to establish an immunosuppressive tumor microenvironment",
+  "url": "https://www.nature.com/articles/s41467-026-80271-8",
+  "journal": "Nature Communications",
+  "journal_group": "Nature",
+  "authors": [
+    "Binita Chakraborty",
+    "Caleb McIver",
+    "Prabuddha Chakraborty",
+    "Michael C. Brown",
+    "Daniel Crowder",
+    "Aditi Goyal"
+  ],
+  "pub_date": "2026-12-18T00:00:00+00:00",
+  "fetched_date": "2026-12-18T13:43:14.015160+00:00",
+  "abstract": "<p>Nature Communications, Published online: 18 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80271-8\">doi:10.1038/s41467-026-80271-8</a></p>\u2018Previously, oestrogens have been shown to promote an immune-suppressive tumour microenvironment. Here, the authors report that oestrogen does so by promoting CX3CR1 upregulation in macrophages, increasing efferocytosis of apoptotic tumour cells and limiting type I interferon signaling",
+  "headline": "Female hormones help tumors hide from immune cells by changing how macrophages work",
+  "why_it_matters": "Many cancers in women are hormone-sensitive, and this research reveals a new way estrogen protects tumors from the immune system. Understanding this mechanism could lead to better treatments that work with hormone therapy to fight cancer more effectively. This is especially important for breast cancer and other estrogen-driven tumors.",
+  "key_findings": [
+    "Estrogen boosts a protein called CX3CR1 on macrophages (immune cells that normally eat dead cancer cells), making them more active at this cleanup job",
+    "When macrophages swallow up dead cancer cells through this enhanced process (called efferocytosis \u2014 basically cellular cleanup), they release signals that suppress interferon (the immune system's alarm signal that alerts other immune cells to attack tumors)",
+    "This suppression of interferon signaling creates an immunosuppressive tumor microenvironment (a neighborhood around the tumor that shuts down anti-cancer immunity), allowing the cancer to grow unchecked",
+    "Estrogen essentially hijacks the normal garbage-collection process to make the tumor invisible to the broader immune system"
+  ],
+  "methods_snapshot": "Researchers used cell culture and animal models to study how estrogen affects macrophage behavior and tumor growth. They measured changes in protein expression, tracked immune signaling pathways, and observed how tumors progressed under different hormonal conditions.",
+  "glossary": [
+    {
+      "term": "Estrogen",
+      "definition": "A female sex hormone that regulates reproductive health and also influences immune cells throughout the body"
+    },
+    {
+      "term": "Macrophages",
+      "definition": "Large white blood cells that act as the immune system's cleanup crew, engulfing dead cells, germs, and debris"
+    },
+    {
+      "term": "Efferocytosis",
+      "definition": "The process by which immune cells eat up and remove dead or dying cells from tissues"
+    },
+    {
+      "term": "CX3CR1",
+      "definition": "A receptor (docking site) on macrophages that, when activated, tells them to engulf more dead cells"
+    },
+    {
+      "term": "Interferon",
+      "definition": "A signaling molecule that acts as an alarm system, telling the immune system to attack cancer and infected cells"
+    },
+    {
+      "term": "Immunosuppressive tumor microenvironment",
+      "definition": "The neighborhood around a tumor where immune cells are shut down or disabled, allowing cancer to hide and grow"
+    },
+    {
+      "term": "Apoptotic cells",
+      "definition": "Cells that are dying through a natural, programmed death process"
+    }
+  ],
+  "cancer_types": [
+    "breast cancer",
+    "other hormone-sensitive tumors"
+  ],
+  "ml_angle": null,
+  "limitations": "The study was conducted in cell cultures and animal models; results may not translate directly to human patients. The mechanisms may vary depending on the type of cancer, stage of disease, and individual differences in hormone sensitivity.",
+  "tags": [
+    "estrogen",
+    "immunotherapy",
+    "macrophages",
+    "breast-cancer",
+    "tumor-microenvironment",
+    "interferon-signaling",
+    "sex-hormones",
+    "immune-evasion"
+  ],
+  "study_type": "preclinical",
+  "impact_score": 4
+}
