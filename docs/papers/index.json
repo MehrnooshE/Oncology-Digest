@@ -1,6 +1,29 @@
 {
-  "last_updated": "2026-12-18T13:43:14.015428+00:00",
+  "last_updated": "2026-12-19T13:01:02.858681+00:00",
   "papers": [
+    {
+      "id": "20261219_polarizable_atomic_multipoles_for_learni",
+      "title": "Polarizable atomic multipoles for learning long-range electrostatics",
+      "url": "https://www.nature.com/articles/s41467-026-79891-x",
+      "journal": "Nature Communications",
+      "pub_date": "2026-12-19T00:00:00+00:00",
+      "fetched_date": "2026-12-19T13:01:02.858356+00:00",
+      "headline": "New AI method predicts how atoms push and pull each other over long distances.",
+      "cancer_types": [],
+      "tags": [
+        "machine learning",
+        "molecular interactions",
+        "drug discovery",
+        "computational chemistry",
+        "atomic forces",
+        "AI model",
+        "materials science",
+        "electrostatics"
+      ],
+      "study_type": "computational",
+      "impact_score": 3,
+      "ml_angle": "An AI model learned to predict how atoms' electrical properties work by being trained only on energy and force data, then proved it could accurately predict electrical behavior without ever being directly taught it."
+    },
     {
       "id": "20261218_estrogens_increase_efferocytosis_of_canc",
       "title": "Estrogens increase efferocytosis of cancer cells by macrophages to establish an immunosuppressive tumor microenvironment",
@@ -2129,31 +2152,6 @@
       ],
       "study_type": "preclinical",
       "impact_score": 3,
-      "ml_angle": null
-    },
-    {
-      "id": "20260918_spatiotemporal_metabolic_networks_in_a_p",
-      "title": "Spatiotemporal metabolic networks in a preclinical model of pancreatic cancer and associated cachexia",
-      "url": "https://www.nature.com/articles/s41467-026-77745-0",
-      "journal": "Nature Communications",
-      "pub_date": "2026-09-18T00:00:00+00:00",
-      "fetched_date": "2026-09-18T12:09:16.918895+00:00",
-      "headline": "Cancer's hidden metabolic ripple effects throughout the body reveal why patients waste away.",
-      "cancer_types": [
-        "pancreatic cancer"
-      ],
-      "tags": [
-        "pancreatic cancer",
-        "cachexia",
-        "metabolism",
-        "metabolomics",
-        "wasting",
-        "preclinical",
-        "longitudinal",
-        "systems biology"
-      ],
-      "study_type": "preclinical",
-      "impact_score": 4,
       "ml_angle": null
     }
   ]
