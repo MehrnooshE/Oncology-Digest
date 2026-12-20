@@ -1,6 +1,28 @@
 {
-  "last_updated": "2026-12-19T13:01:02.858681+00:00",
+  "last_updated": "2026-12-20T13:07:48.019269+00:00",
   "papers": [
+    {
+      "id": "20261220_a_sex_resolved_single_cell_multi_omic_at",
+      "title": "A sex-resolved single-cell multi-omic atlas of mouse liver ageing",
+      "url": "https://www.nature.com/articles/s41556-026-02138-w",
+      "journal": "Nature Cell Biology",
+      "pub_date": "2026-12-15T00:00:00+00:00",
+      "fetched_date": "2026-12-20T13:07:48.018992+00:00",
+      "headline": "Women's livers age differently than men's, with a surprising brain-related protein activation.",
+      "cancer_types": [],
+      "tags": [
+        "sex-differences",
+        "liver-aging",
+        "single-cell-genomics",
+        "ASCL1",
+        "multi-omics",
+        "precision-medicine",
+        "age-related-disease"
+      ],
+      "study_type": "single-cell",
+      "impact_score": 4,
+      "ml_angle": null
+    },
     {
       "id": "20261219_polarizable_atomic_multipoles_for_learni",
       "title": "Polarizable atomic multipoles for learning long-range electrostatics",
@@ -2128,30 +2150,6 @@
       ],
       "study_type": "preclinical",
       "impact_score": 4,
-      "ml_angle": null
-    },
-    {
-      "id": "20260919_editorial_expression_of_concern__swi_snf",
-      "title": "Editorial Expression of Concern: SWI/SNF-mutant cancers depend on catalytic and non-catalytic activity of EZH2",
-      "url": "https://www.nature.com/articles/s41591-026-04708-9",
-      "journal": "Nature Medicine",
-      "pub_date": "2026-09-18T00:00:00+00:00",
-      "fetched_date": "2026-09-19T11:51:53.282050+00:00",
-      "headline": "Some cancers need a protein called EZH2 to survive in two different ways at once.",
-      "cancer_types": [
-        "SWI/SNF-mutant cancers (multiple tumor types including some blood and solid tumors)"
-      ],
-      "tags": [
-        "epigenetics",
-        "protein-function",
-        "cancer-dependency",
-        "targeted-therapy",
-        "SWI-SNF-mutation",
-        "drug-resistance",
-        "mechanism-of-action"
-      ],
-      "study_type": "preclinical",
-      "impact_score": 3,
       "ml_angle": null
     }
   ]

@@ -1,0 +1,67 @@
+{
+  "id": "20261220_a_sex_resolved_single_cell_multi_omic_at",
+  "title": "A sex-resolved single-cell multi-omic atlas of mouse liver ageing",
+  "url": "https://www.nature.com/articles/s41556-026-02138-w",
+  "journal": "Nature Cell Biology",
+  "journal_group": "Nature",
+  "authors": [
+    "Nishat Sarker",
+    "Na Yang",
+    "Sadia Afrin",
+    "Michel Bernier",
+    "Nirad Banskota",
+    "Minjung Kwon"
+  ],
+  "pub_date": "2026-12-15T00:00:00+00:00",
+  "fetched_date": "2026-12-20T13:07:48.018992+00:00",
+  "abstract": "<p>Nature Cell Biology, Published online: 15 December 2026; <a href=\"https://www.nature.com/articles/s41556-026-02138-w\">doi:10.1038/s41556-026-02138-w</a></p>Sarker, Yang and colleagues present a lifespan- and sex-resolved single-cell multi-omic atlas of the mouse liver with paired RNA and ATAC modalities. They observe female-specific activation of the pro-neural transcription factor ASCL1 during ageing.",
+  "headline": "Women's livers age differently than men's, with a surprising brain-related protein activation.",
+  "why_it_matters": "Understanding how aging affects male and female livers differently could help doctors develop better treatments for age-related liver diseases and potentially cancer. Since women and men have been treated the same in most medical research, this discovery highlights why we need sex-specific medicine. This work might eventually explain why some liver diseases progress differently in men versus women.",
+  "key_findings": [
+    "Researchers created a detailed map of how individual liver cells change with age in both male and female mice, tracking which genes turn on and off.",
+    "Female mice showed unique activation of a protein called ASCL1 \u2014 a 'master switch' protein normally involved in brain development \u2014 that doesn't activate the same way in male livers during aging.",
+    "The study used paired measurements of RNA (the instructions cells follow) and ATAC (which shows which parts of DNA are accessible to be read), giving a more complete picture of what's happening in each cell.",
+    "Sex-specific patterns emerged across the lifespan, meaning aging doesn't happen identically in male and female livers \u2014 a finding usually overlooked in research."
+  ],
+  "methods_snapshot": "Scientists examined individual liver cells from mice at different ages using single-cell sequencing (reading the genetic activity in thousands of individual cells one by one) paired with ATAC analysis (a technique that reveals which DNA regions are 'open' and active). They compared results between males and females to identify sex-specific differences.",
+  "glossary": [
+    {
+      "term": "single-cell multi-omic",
+      "definition": "Looking at multiple types of biological information (like genes and DNA accessibility) in one individual cell at a time, rather than averaging across millions of cells."
+    },
+    {
+      "term": "ASCL1",
+      "definition": "A master control protein that normally tells cells to become brain cells, but was unexpectedly activated in aging female livers."
+    },
+    {
+      "term": "RNA",
+      "definition": "The temporary instructions that cells read from DNA to make proteins and do their jobs."
+    },
+    {
+      "term": "ATAC",
+      "definition": "A technique that shows which parts of DNA are unraveled and accessible for a cell to read (like finding bookmarks in a closed library)."
+    },
+    {
+      "term": "Sex-resolved",
+      "definition": "Analyzed separately for males and females to find differences between the sexes."
+    },
+    {
+      "term": "Transcription factor",
+      "definition": "A protein that acts like a light switch, turning specific genes on or off."
+    }
+  ],
+  "cancer_types": [],
+  "ml_angle": null,
+  "limitations": "This research was done in mice, so we don't yet know if the same sex-specific aging patterns happen in human livers. The study is also focused on normal aging rather than disease, so we still need to test whether these findings explain why men and women develop liver disease differently.",
+  "tags": [
+    "sex-differences",
+    "liver-aging",
+    "single-cell-genomics",
+    "ASCL1",
+    "multi-omics",
+    "precision-medicine",
+    "age-related-disease"
+  ],
+  "study_type": "single-cell",
+  "impact_score": 4
+}
