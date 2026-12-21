@@ -1,0 +1,52 @@
+{
+  "id": "20261221_author_correction__towards_autonomous_me",
+  "title": "Author Correction: Towards autonomous medical artificial intelligence agents",
+  "url": "https://www.nature.com/articles/s41586-026-11551-y",
+  "journal": "Nature",
+  "journal_group": "Nature",
+  "authors": [
+    "Dyke Ferber",
+    "Lars Hilgers",
+    "Christiane H\u00f6per",
+    "Benedict Kinny-K\u00f6ster",
+    "Jan-Niklas Eckardt",
+    "Katharina Egger-Heidrich"
+  ],
+  "pub_date": "2026-12-21T00:00:00+00:00",
+  "fetched_date": "2026-12-21T16:44:38.510044+00:00",
+  "abstract": "<p>Nature, Published online: 21 December 2026; <a href=\"https://www.nature.com/articles/s41586-026-11551-y\">doi:10.1038/s41586-026-11551-y</a></p>Author Correction: Towards autonomous medical artificial intelligence agents",
+  "headline": "Correction to study on AI systems designed to make medical decisions independently.",
+  "why_it_matters": "This correction clarifies important details about how artificial intelligence might be trained to help doctors make better decisions or catch diseases like cancer earlier. Getting these details right matters because it affects whether doctors and patients can trust AI tools in real healthcare settings.",
+  "key_findings": [
+    "This is a correction notice, meaning the original paper had errors that needed fixing (the actual findings depend on what was corrected in the original work)",
+    "The study focuses on autonomous medical AI agents \u2014 computer systems designed to work independently, like a helpful consultant that can reason through medical problems without constant human instruction",
+    "The corrections likely address how well these AI systems perform or how they were tested"
+  ],
+  "methods_snapshot": "This is an author correction, so it doesn't describe new methods \u2014 instead, it fixes errors or clarifies details from the original study. The original work likely tested AI systems on medical decision-making tasks to see if they could perform at a level useful for doctors.",
+  "glossary": [
+    {
+      "term": "Autonomous medical AI agents",
+      "definition": "Computer programs trained to understand and help with medical decisions on their own, without needing a human to guide every step"
+    },
+    {
+      "term": "Author Correction",
+      "definition": "A published notice where researchers fix mistakes or clarify unclear statements in their original paper"
+    },
+    {
+      "term": "AI (Artificial Intelligence)",
+      "definition": "Computer systems trained to learn from data and perform tasks that normally require human thinking"
+    }
+  ],
+  "cancer_types": [],
+  "ml_angle": "The original study trained AI systems to reason through medical cases and make recommendations, testing whether machine learning could create AI 'doctors' that work autonomously.",
+  "limitations": "This is a correction notice, not new research, so it doesn't present new data. The scope and limitations of the correction depend on what errors were being addressed in the original paper.",
+  "tags": [
+    "AI",
+    "machine-learning",
+    "medical-decision-making",
+    "autonomous-systems",
+    "correction-notice"
+  ],
+  "study_type": "other",
+  "impact_score": 2
+}

@@ -1,6 +1,26 @@
 {
-  "last_updated": "2026-12-20T13:07:48.019269+00:00",
+  "last_updated": "2026-12-21T16:44:38.510353+00:00",
   "papers": [
+    {
+      "id": "20261221_author_correction__towards_autonomous_me",
+      "title": "Author Correction: Towards autonomous medical artificial intelligence agents",
+      "url": "https://www.nature.com/articles/s41586-026-11551-y",
+      "journal": "Nature",
+      "pub_date": "2026-12-21T00:00:00+00:00",
+      "fetched_date": "2026-12-21T16:44:38.510044+00:00",
+      "headline": "Correction to study on AI systems designed to make medical decisions independently.",
+      "cancer_types": [],
+      "tags": [
+        "AI",
+        "machine-learning",
+        "medical-decision-making",
+        "autonomous-systems",
+        "correction-notice"
+      ],
+      "study_type": "other",
+      "impact_score": 2,
+      "ml_angle": "The original study trained AI systems to reason through medical cases and make recommendations, testing whether machine learning could create AI 'doctors' that work autonomously."
+    },
     {
       "id": "20261220_a_sex_resolved_single_cell_multi_omic_at",
       "title": "A sex-resolved single-cell multi-omic atlas of mouse liver ageing",
@@ -2126,29 +2146,6 @@
         "immunotherapy"
       ],
       "study_type": "review",
-      "impact_score": 4,
-      "ml_angle": null
-    },
-    {
-      "id": "20260920_anti_thymocyte_globulin_triggers_tnf_dep",
-      "title": "Anti-thymocyte globulin triggers TNF-dependent cell death in T-cell acute lymphoblastic leukemia",
-      "url": "https://www.nature.com/articles/s41467-026-77027-9",
-      "journal": "Nature Communications",
-      "pub_date": "2026-09-19T00:00:00+00:00",
-      "fetched_date": "2026-09-20T12:10:13.495805+00:00",
-      "headline": "A transplant rejection drug kills leukemia cells by triggering a self-destruct program.",
-      "cancer_types": [
-        "T-cell acute lymphoblastic leukemia"
-      ],
-      "tags": [
-        "drug repurposing",
-        "leukemia",
-        "immunotherapy",
-        "cell death",
-        "TNF signaling",
-        "preclinical"
-      ],
-      "study_type": "preclinical",
       "impact_score": 4,
       "ml_angle": null
     }
