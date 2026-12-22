@@ -1,0 +1,69 @@
+{
+  "id": "20261222_decoding_autosomal_random_monoallelic_ex",
+  "title": "Decoding autosomal random monoallelic expression in mouse olfactory sensory neurons by allele-specific single-cell multi-omic sequencing",
+  "url": "https://www.nature.com/articles/s41467-026-80637-y",
+  "journal": "Nature Communications",
+  "journal_group": "Nature",
+  "authors": [
+    "Tingting Huang",
+    "Jing Tan",
+    "Jiawen Yang",
+    "Peiyu Shi",
+    "Weixing Zhang",
+    "Wasiyu Yuan"
+  ],
+  "pub_date": "2026-12-22T00:00:00+00:00",
+  "fetched_date": "2026-12-22T14:52:31.187576+00:00",
+  "abstract": "<p>Nature Communications, Published online: 22 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80637-y\">doi:10.1038/s41467-026-80637-y</a></p>Random monoallelic expression in tissues remains poorly understood. Here, authors show that about ~2.8% of genes exhibit this pattern in mouse olfactory sensory neurons, shaping gene dosage variation and neuronal diversity.",
+  "headline": "Scientists discover that some genes randomly switch off in nose smell cells, creating hidden variation.",
+  "why_it_matters": "Your nose cells need to detect thousands of different smells. This research reveals a hidden source of diversity in how those cells work, which could help us understand why people smell differently and may eventually inform how we design treatments for diseases affecting the nervous system.",
+  "key_findings": [
+    "About 2.8% of genes in mouse olfactory sensory neurons (cells that detect smells in your nose) show random monoallelic expression\u2014meaning only one copy of a gene is turned on, while the other copy is randomly silenced.",
+    "This random on-off switching happens independently in each individual cell, creating variation in gene dosage (the amount of protein a gene makes) across the population of nose cells.",
+    "This pattern shapes neuronal diversity\u2014making each smell-detecting cell slightly different from its neighbors, even though they're genetically identical.",
+    "Researchers used allele-specific single-cell multi-omic sequencing (examining both which genes are active and what proteins are made in individual cells) to decode this pattern at unprecedented detail.",
+    "The findings suggest random monoallelic expression is a natural mechanism for generating cellular diversity in sensory tissues (tissues that detect stimuli like smell, sight, or touch)."
+  ],
+  "methods_snapshot": "Scientists studied individual mouse nose cells one at a time using advanced sequencing technology that tracks which version of each gene (allele) is turned on or off. They combined this with protein-level measurements to understand both genetic activity and functional consequences in the same cell.",
+  "glossary": [
+    {
+      "term": "monoallelic expression",
+      "definition": "Using only one of your two copies of a gene while the other stays silent\u2014like reading from only one of two identical instruction manuals."
+    },
+    {
+      "term": "allele",
+      "definition": "One of two versions of a gene you inherit (one from each parent)\u2014they may have small differences but code for the same trait."
+    },
+    {
+      "term": "olfactory sensory neurons",
+      "definition": "Brain cells in your nose that detect smells and send signals to your brain."
+    },
+    {
+      "term": "gene dosage",
+      "definition": "The amount of protein produced by a gene\u2014more active genes make more protein."
+    },
+    {
+      "term": "single-cell sequencing",
+      "definition": "A technique that reads the genetic activity of one cell at a time, rather than averaging across millions of cells mixed together."
+    },
+    {
+      "term": "multi-omic",
+      "definition": "Measuring multiple types of biological information at once, such as active genes plus the proteins they produce."
+    }
+  ],
+  "cancer_types": [],
+  "ml_angle": null,
+  "limitations": "This study was performed in mice, so findings may not directly translate to human nose cells or other tissues. The research focuses on one tissue type, so it's unclear how widespread this random gene-switching pattern is across the body.",
+  "tags": [
+    "olfactory-neurons",
+    "gene-expression",
+    "single-cell-biology",
+    "neuronal-diversity",
+    "monoallelic-expression",
+    "sensory-biology",
+    "genomics",
+    "mouse-model"
+  ],
+  "study_type": "single-cell",
+  "impact_score": 4
+}
