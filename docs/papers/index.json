@@ -1,6 +1,27 @@
 {
-  "last_updated": "2026-12-22T14:52:31.187918+00:00",
+  "last_updated": "2026-12-23T14:43:46.777999+00:00",
   "papers": [
+    {
+      "id": "20261223__everybody_could_become_a_pi___google_re",
+      "title": "\u2018Everybody could become a PI\u2019: Google research chief on how AI is changing science",
+      "url": "https://www.nature.com/articles/d41586-026-04157-x",
+      "journal": "Nature",
+      "pub_date": "2026-12-23T00:00:00+00:00",
+      "fetched_date": "2026-12-23T14:43:46.777695+00:00",
+      "headline": "AI is democratizing science by letting more researchers make discoveries without specialized training.",
+      "cancer_types": [],
+      "tags": [
+        "artificial-intelligence",
+        "scientific-democratization",
+        "research-acceleration",
+        "machine-learning",
+        "future-of-science",
+        "institutional-change"
+      ],
+      "study_type": "review",
+      "impact_score": 3,
+      "ml_angle": "AI systems can now assist in experimental design, data analysis, and hypothesis generation \u2014 tasks that previously required years of human expertise \u2014 potentially allowing more people to conduct sophisticated cancer research."
+    },
     {
       "id": "20261222_decoding_autosomal_random_monoallelic_ex",
       "title": "Decoding autosomal random monoallelic expression in mouse olfactory sensory neurons by allele-specific single-cell multi-omic sequencing",
@@ -2115,31 +2136,6 @@
         "cancer burden"
       ],
       "study_type": "review",
-      "impact_score": 4,
-      "ml_angle": null
-    },
-    {
-      "id": "20260923__b_an_antibody_drug_conjugate_for_small_",
-      "title": "<b>An antibody\u2013drug conjugate for small-cell lung cancer</b>",
-      "url": "https://www.nature.com/articles/d41591-026-00047-x",
-      "journal": "Nature Medicine",
-      "pub_date": "2026-09-23T00:00:00+00:00",
-      "fetched_date": "2026-09-23T12:40:21.428198+00:00",
-      "headline": "New drug combination shows promise for hard-to-treat lung cancer patients.",
-      "cancer_types": [
-        "small-cell lung cancer"
-      ],
-      "tags": [
-        "lung cancer",
-        "targeted therapy",
-        "antibody-drug conjugate",
-        "clinical trial",
-        "oncology",
-        "treatment",
-        "Phase 3",
-        "precision medicine"
-      ],
-      "study_type": "clinical trial",
       "impact_score": 4,
       "ml_angle": null
     }
