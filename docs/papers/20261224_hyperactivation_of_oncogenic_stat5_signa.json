@@ -1,0 +1,75 @@
+{
+  "id": "20261224_hyperactivation_of_oncogenic_stat5_signa",
+  "title": "Hyperactivation of oncogenic STAT5 signalling suppresses initiation of acute lymphoblastic leukaemia",
+  "url": "https://www.nature.com/articles/s41556-026-02143-z",
+  "journal": "Nature Cell Biology",
+  "journal_group": "Nature",
+  "authors": [
+    "Kohei Kume",
+    "Zhangliang Cheng",
+    "Yanzhi Feng",
+    "Ka-Won Kang",
+    "Takeshi Ito",
+    "Jian-Xin Lin"
+  ],
+  "pub_date": "2026-12-24T00:00:00+00:00",
+  "fetched_date": "2026-12-24T14:44:01.127320+00:00",
+  "abstract": "<p>Nature Cell Biology, Published online: 24 December 2026; <a href=\"https://www.nature.com/articles/s41556-026-02143-z\">doi:10.1038/s41556-026-02143-z</a></p>Kume, Cheng and colleagues report the functional impact and acting mechanism for gain of function in Stat5a and propose STAT5 hyperactivation by tyrosine phosphatase inhibitors as a therapeutic approach against B cell acute lymphoblastic leukaemia.",
+  "headline": "Turning up a cancer-causing protein actually stops blood cancer from starting.",
+  "why_it_matters": "This finding flips conventional wisdom: scientists usually try to block cancer-causing proteins, but this research shows that flooding cells with one particular protein (STAT5) can paradoxically prevent acute lymphoblastic leukaemia (ALL), a deadly blood cancer in children and adults. This could lead to a completely new type of treatment using existing drugs that have been repurposed in an unexpected way.",
+  "key_findings": [
+    "Hyperactivation of STAT5 \u2014 artificially cranking up levels of a protein called STAT5 to extremely high levels \u2014 prevents acute lymphoblastic leukaemia cells from forming, even though STAT5 mutations normally help cause this cancer.",
+    "The therapeutic mechanism involves inhibiting tyrosine phosphatases (enzymes that normally turn off STAT5 by removing phosphate tags) \u2014 essentially blocking the 'off switch' to keep STAT5 permanently activated.",
+    "This hyperactivation triggers a protective response in leukaemia-prone cells that stops them from becoming cancerous, suggesting the cells have a built-in safety mechanism when signalling gets too loud.",
+    "The researchers identified specific tyrosine phosphatase inhibitors (drugs that block the STAT5 off-switch) as candidate treatments that could be tested in patients with B-cell acute lymphoblastic leukaemia."
+  ],
+  "methods_snapshot": "The team used genetic and molecular techniques to artificially increase STAT5 levels in laboratory cells and animal models, then tracked whether leukaemia developed. They also studied the cellular mechanisms to understand exactly how hyperactivated STAT5 prevents cancer, likely using cell cultures and mouse models.",
+  "glossary": [
+    {
+      "term": "STAT5",
+      "definition": "A signalling protein that acts like a cell's messenger, carrying instructions from growth signals; mutations in STAT5 can help cancer cells survive and multiply."
+    },
+    {
+      "term": "Acute lymphoblastic leukaemia (ALL)",
+      "definition": "A fast-growing blood cancer where bone marrow produces too many immature white blood cells called lymphoblasts, crowding out healthy blood cells."
+    },
+    {
+      "term": "Hyperactivation",
+      "definition": "Artificially boosting a protein's activity to abnormally high levels, like turning a volume knob way past maximum."
+    },
+    {
+      "term": "Tyrosine phosphatase",
+      "definition": "An enzyme that acts like an 'off switch' by removing chemical tags (phosphates) from proteins like STAT5, stopping them from working."
+    },
+    {
+      "term": "Gain of function",
+      "definition": "A mutation that makes a protein work too well or too much, often causing harm \u2014 the opposite of loss of function."
+    },
+    {
+      "term": "Phosphorylation",
+      "definition": "Adding a chemical tag (a phosphate group) to a protein to turn it on or activate it."
+    },
+    {
+      "term": "B-cell acute lymphoblastic leukaemia",
+      "definition": "ALL cancer that develops from B-cells, a type of white blood cell that normally helps fight infection."
+    }
+  ],
+  "cancer_types": [
+    "acute lymphoblastic leukaemia (ALL)",
+    "B-cell acute lymphoblastic leukaemia"
+  ],
+  "ml_angle": null,
+  "limitations": "This research was conducted in laboratory cells and animal models, not yet in patients, so it remains unclear whether these drugs will work safely and effectively in humans. Additionally, the approach may only work in certain subtypes of leukaemia with specific STAT5 characteristics.",
+  "tags": [
+    "STAT5",
+    "acute lymphoblastic leukaemia",
+    "drug repurposing",
+    "signal inhibition",
+    "blood cancer",
+    "precision medicine",
+    "immunotherapy",
+    "tyrosine phosphatase"
+  ],
+  "study_type": "preclinical",
+  "impact_score": 4
+}

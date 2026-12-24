@@ -1,6 +1,32 @@
 {
-  "last_updated": "2026-12-23T14:43:46.777999+00:00",
+  "last_updated": "2026-12-24T14:44:01.127644+00:00",
   "papers": [
+    {
+      "id": "20261224_hyperactivation_of_oncogenic_stat5_signa",
+      "title": "Hyperactivation of oncogenic STAT5 signalling suppresses initiation of acute lymphoblastic leukaemia",
+      "url": "https://www.nature.com/articles/s41556-026-02143-z",
+      "journal": "Nature Cell Biology",
+      "pub_date": "2026-12-24T00:00:00+00:00",
+      "fetched_date": "2026-12-24T14:44:01.127320+00:00",
+      "headline": "Turning up a cancer-causing protein actually stops blood cancer from starting.",
+      "cancer_types": [
+        "acute lymphoblastic leukaemia (ALL)",
+        "B-cell acute lymphoblastic leukaemia"
+      ],
+      "tags": [
+        "STAT5",
+        "acute lymphoblastic leukaemia",
+        "drug repurposing",
+        "signal inhibition",
+        "blood cancer",
+        "precision medicine",
+        "immunotherapy",
+        "tyrosine phosphatase"
+      ],
+      "study_type": "preclinical",
+      "impact_score": 4,
+      "ml_angle": null
+    },
     {
       "id": "20261223__everybody_could_become_a_pi___google_re",
       "title": "\u2018Everybody could become a PI\u2019: Google research chief on how AI is changing science",
@@ -2108,36 +2134,6 @@
       "study_type": "review",
       "impact_score": 2,
       "ml_angle": "AI bots use machine learning (algorithms that learn from examples) to identify researcher contact information and craft personalized requests that sound legitimate, making it harder for scientists to distinguish real opportunities from automated spam."
-    },
-    {
-      "id": "20260924_developing_cancer_control_policies_to_ad",
-      "title": "Developing cancer-control policies to address the cancer burden among young adults",
-      "url": "https://www.nature.com/articles/s41591-026-04653-7",
-      "journal": "Nature Medicine",
-      "pub_date": "2026-09-24T00:00:00+00:00",
-      "fetched_date": "2026-09-24T12:38:36.851347+00:00",
-      "headline": "New policies could better prevent and treat cancer in young adults worldwide.",
-      "cancer_types": [
-        "breast cancer",
-        "colorectal cancer",
-        "cervical cancer",
-        "melanoma",
-        "testicular cancer",
-        "hematologic cancers (blood cancers)",
-        "lung cancer"
-      ],
-      "tags": [
-        "young adults",
-        "cancer policy",
-        "prevention",
-        "healthcare equity",
-        "public health",
-        "global health",
-        "cancer burden"
-      ],
-      "study_type": "review",
-      "impact_score": 4,
-      "ml_angle": null
     }
   ]
 }
