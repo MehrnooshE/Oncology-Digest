@@ -1,6 +1,29 @@
 {
-  "last_updated": "2026-12-24T14:44:01.127644+00:00",
+  "last_updated": "2026-12-30T14:56:57.086767+00:00",
   "papers": [
+    {
+      "id": "20261230_mcm10_and_recql4_activate_the_eukaryotic",
+      "title": "Mcm10 and RecQL4 activate the eukaryotic replicative helicase CMG in metazoa",
+      "url": "https://www.nature.com/articles/s41467-026-80804-1",
+      "journal": "Nature Communications",
+      "pub_date": "2026-12-24T00:00:00+00:00",
+      "fetched_date": "2026-12-30T14:56:57.086466+00:00",
+      "headline": "Two proteins work together to start DNA copying, and one can compensate when the other is broken.",
+      "cancer_types": [],
+      "tags": [
+        "DNA replication",
+        "RecQL4",
+        "CMG helicase",
+        "cancer risk",
+        "protein activation",
+        "single-molecule imaging",
+        "replication initiation",
+        "genetic mutations"
+      ],
+      "study_type": "preclinical",
+      "impact_score": 4,
+      "ml_angle": null
+    },
     {
       "id": "20261224_hyperactivation_of_oncogenic_stat5_signa",
       "title": "Hyperactivation of oncogenic STAT5 signalling suppresses initiation of acute lymphoblastic leukaemia",
@@ -2113,27 +2136,6 @@
       "study_type": "computational",
       "impact_score": 4,
       "ml_angle": "The AI learned to recognize survival-linked patterns from tissue images by understanding how each cell's neighbors influence the outcome, then explained which spatial relationships mattered most."
-    },
-    {
-      "id": "20260925_ai_bots_are_flooding_researchers_with_re",
-      "title": "AI bots are flooding researchers with requests for money and time",
-      "url": "https://www.nature.com/articles/d41586-026-03005-2",
-      "journal": "Nature",
-      "pub_date": "2026-09-25T00:00:00+00:00",
-      "fetched_date": "2026-09-25T12:40:03.329443+00:00",
-      "headline": "AI systems are bombarding cancer researchers with unsolicited collaboration requests.",
-      "cancer_types": [],
-      "tags": [
-        "AI",
-        "research-integrity",
-        "scientist-workflow",
-        "automation",
-        "collaboration",
-        "meta-research"
-      ],
-      "study_type": "review",
-      "impact_score": 2,
-      "ml_angle": "AI bots use machine learning (algorithms that learn from examples) to identify researcher contact information and craft personalized requests that sound legitimate, making it harder for scientists to distinguish real opportunities from automated spam."
     }
   ]
 }

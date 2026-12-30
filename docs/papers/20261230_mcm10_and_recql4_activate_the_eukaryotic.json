@@ -1,0 +1,68 @@
+{
+  "id": "20261230_mcm10_and_recql4_activate_the_eukaryotic",
+  "title": "Mcm10 and RecQL4 activate the eukaryotic replicative helicase CMG in metazoa",
+  "url": "https://www.nature.com/articles/s41467-026-80804-1",
+  "journal": "Nature Communications",
+  "journal_group": "Nature",
+  "authors": [
+    "Riki Terui",
+    "Larissa A. Sambel",
+    "Jinho Park",
+    "Elyse Hsin-Lien Hwang",
+    "Benjamin Rhys Duewell",
+    "Dan Song"
+  ],
+  "pub_date": "2026-12-24T00:00:00+00:00",
+  "fetched_date": "2026-12-30T14:56:57.086466+00:00",
+  "abstract": "<p>Nature Communications, Published online: 24 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80804-1\">doi:10.1038/s41467-026-80804-1</a></p>How the CMG helicase is activated during replication initiation is poorly understood. Here, the authors use single-molecule imaging and ensemble biochemistry to show that RecQL4 and Mcm10 have overlapping roles in CMG activation. Mcm10 masks initiation defects caused by pathologic RecQL4 mutations.",
+  "headline": "Two proteins work together to start DNA copying, and one can compensate when the other is broken.",
+  "why_it_matters": "Cancer cells rely on copying their DNA correctly and quickly. If we understand how this process starts, we might find new ways to stop cancer cells from dividing. Some people are born with mutations in one of these proteins (RecQL4), which increases cancer risk \u2014 this research suggests a backup system might protect them.",
+  "key_findings": [
+    "RecQL4 and Mcm10 (two proteins that help start DNA copying) have overlapping jobs \u2014 they can partly do each other's work, like two backup systems.",
+    "The CMG helicase (a molecular machine that unzips DNA so it can be copied) needs both RecQL4 and Mcm10 to 'wake up' and start working at the right time.",
+    "When RecQL4 is mutated (broken), Mcm10 can step in and compensate, explaining why some people with RecQL4 mutations don't always develop cancer immediately.",
+    "The researchers used single-molecule imaging (watching individual proteins at work under a microscope) combined with test-tube experiments to see these proteins in action."
+  ],
+  "methods_snapshot": "Scientists used two complementary approaches: single-molecule imaging (a type of microscopy that watches individual protein molecules in real time) and ensemble biochemistry (mixing proteins in a test tube to observe how they interact as groups). Together, these methods revealed how RecQL4 and Mcm10 activate the CMG helicase.",
+  "glossary": [
+    {
+      "term": "CMG helicase",
+      "definition": "A protein complex that unzips the double helix of DNA, like opening a zipper, so the cell can copy the genetic instructions."
+    },
+    {
+      "term": "RecQL4",
+      "definition": "A helper protein that assists in starting DNA replication; mutations in this gene are linked to cancer-prone syndromes in humans."
+    },
+    {
+      "term": "Mcm10",
+      "definition": "Another helper protein involved in preparing DNA for copying; works alongside RecQL4."
+    },
+    {
+      "term": "Replication initiation",
+      "definition": "The process of getting DNA copying started \u2014 turning on the molecular machines that duplicate genetic material."
+    },
+    {
+      "term": "Single-molecule imaging",
+      "definition": "A microscopy technique that tracks the behavior of individual protein molecules rather than millions at once."
+    },
+    {
+      "term": "Metazoa",
+      "definition": "The scientific term for animals with many cells (including humans), as opposed to single-celled organisms."
+    }
+  ],
+  "cancer_types": [],
+  "ml_angle": null,
+  "limitations": "This study was done in test tubes and with purified proteins, not in living cells or animals yet, so the full picture in real cancer may be more complex. The findings explain one piece of why RecQL4 mutations sometimes cause cancer, but other factors clearly also matter.",
+  "tags": [
+    "DNA replication",
+    "RecQL4",
+    "CMG helicase",
+    "cancer risk",
+    "protein activation",
+    "single-molecule imaging",
+    "replication initiation",
+    "genetic mutations"
+  ],
+  "study_type": "preclinical",
+  "impact_score": 4
+}
