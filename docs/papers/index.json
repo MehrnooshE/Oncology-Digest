@@ -1,6 +1,29 @@
 {
-  "last_updated": "2026-12-30T14:56:57.086767+00:00",
+  "last_updated": "2026-12-31T15:09:54.571669+00:00",
   "papers": [
+    {
+      "id": "20261231_robotic_telesurgery_brings_surgical_expe",
+      "title": "Robotic telesurgery brings surgical expertise across continents",
+      "url": "https://www.nature.com/articles/d41586-026-03946-8",
+      "journal": "Nature",
+      "pub_date": "2026-12-23T00:00:00+00:00",
+      "fetched_date": "2026-12-31T15:09:54.571398+00:00",
+      "headline": "Surgeons in America successfully operated on patients in Angola using remote-controlled robots.",
+      "cancer_types": [
+        "prostate cancer"
+      ],
+      "tags": [
+        "telesurgery",
+        "robotic surgery",
+        "prostate cancer",
+        "global health",
+        "surgical innovation",
+        "medical access"
+      ],
+      "study_type": "clinical trial",
+      "impact_score": 4,
+      "ml_angle": null
+    },
     {
       "id": "20261230_mcm10_and_recql4_activate_the_eukaryotic",
       "title": "Mcm10 and RecQL4 activate the eukaryotic replicative helicase CMG in metazoa",
@@ -2108,34 +2131,6 @@
       "study_type": "review",
       "impact_score": 3,
       "ml_angle": null
-    },
-    {
-      "id": "20260926_spacey_links_spatial_tissue_patterns_to_",
-      "title": "SpaCEy links spatial tissue patterns to clinical outcomes using explainable graph neural networks",
-      "url": "https://www.nature.com/articles/s41467-026-77924-z",
-      "journal": "Nature Communications",
-      "pub_date": "2026-09-26T00:00:00+00:00",
-      "fetched_date": "2026-09-26T12:08:40.955768+00:00",
-      "headline": "New AI tool predicts cancer survival by mapping where cells sit in tumors.",
-      "cancer_types": [
-        "colorectal",
-        "lung",
-        "breast",
-        "ovarian",
-        "melanoma"
-      ],
-      "tags": [
-        "spatial-biology",
-        "neural-networks",
-        "tumor-microenvironment",
-        "prognostic-biomarker",
-        "explainable-AI",
-        "computational-pathology",
-        "immunotherapy"
-      ],
-      "study_type": "computational",
-      "impact_score": 4,
-      "ml_angle": "The AI learned to recognize survival-linked patterns from tissue images by understanding how each cell's neighbors influence the outcome, then explained which spatial relationships mattered most."
     }
   ]
 }
