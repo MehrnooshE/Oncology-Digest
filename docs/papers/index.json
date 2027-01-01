@@ -1,6 +1,30 @@
 {
-  "last_updated": "2026-12-31T15:09:54.571669+00:00",
+  "last_updated": "2027-01-01T15:41:11.856938+00:00",
   "papers": [
+    {
+      "id": "20270101_effect_of_organised_prostate_cancer_test",
+      "title": "Effect of organised prostate cancer testing in men on diagnostic waiting times, testing frequency, and tests performance: A mixed-methods study",
+      "url": "https://www.nature.com/articles/s41467-026-80706-2",
+      "journal": "Nature Communications",
+      "pub_date": "2026-12-28T00:00:00+00:00",
+      "fetched_date": "2027-01-01T15:41:11.856630+00:00",
+      "headline": "Organized prostate cancer screening speeds up diagnosis and reduces patient stress compared to ad-hoc testing.",
+      "cancer_types": [
+        "prostate cancer"
+      ],
+      "tags": [
+        "prostate cancer",
+        "screening programs",
+        "diagnostic efficiency",
+        "patient experience",
+        "healthcare systems",
+        "waiting times",
+        "quality of care"
+      ],
+      "study_type": "other",
+      "impact_score": 4,
+      "ml_angle": null
+    },
     {
       "id": "20261231_robotic_telesurgery_brings_surgical_expe",
       "title": "Robotic telesurgery brings surgical expertise across continents",
@@ -2109,27 +2133,6 @@
       ],
       "study_type": "review",
       "impact_score": 4,
-      "ml_angle": null
-    },
-    {
-      "id": "20260927_does_expansion_of_clinical_trial_capacit",
-      "title": "Does expansion of clinical trial capacity improve healthcare access?",
-      "url": "https://www.nature.com/articles/s41591-026-04683-1",
-      "journal": "Nature Medicine",
-      "pub_date": "2026-09-25T00:00:00+00:00",
-      "fetched_date": "2026-09-27T12:54:07.613626+00:00",
-      "headline": "More cancer trials in China exist, but they're concentrated in top hospitals, creating unequal access.",
-      "cancer_types": [],
-      "tags": [
-        "clinical trials",
-        "healthcare equity",
-        "cancer access",
-        "China",
-        "geographic disparities",
-        "healthcare policy"
-      ],
-      "study_type": "review",
-      "impact_score": 3,
       "ml_angle": null
     }
   ]

@@ -1,0 +1,69 @@
+{
+  "id": "20270101_effect_of_organised_prostate_cancer_test",
+  "title": "Effect of organised prostate cancer testing in men on diagnostic waiting times, testing frequency, and tests performance: A mixed-methods study",
+  "url": "https://www.nature.com/articles/s41467-026-80706-2",
+  "journal": "Nature Communications",
+  "journal_group": "Nature",
+  "authors": [
+    "Ahmad Abbadi",
+    "Amanda van der Westhuizen",
+    "Markus Arvendell",
+    "Alessio Crippa",
+    "Lottie Phillips",
+    "Jan Chandra Engel"
+  ],
+  "pub_date": "2026-12-28T00:00:00+00:00",
+  "fetched_date": "2027-01-01T15:41:11.856630+00:00",
+  "abstract": "<p>Nature Communications, Published online: 28 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80706-2\">doi:10.1038/s41467-026-80706-2</a></p>There is a need for further evidence on the effectiveness of Organised Prostate Cancer (PCa) Testing programme in improving health system performance and its advantage over Opportunist prostate cancer testing. Here the authors show that organised and structurally coherent PCa testing can accelerate diagnosis, improve adherence to diagnostic investigations and provide psychological benefits by reducing waiting times compared to opportunistic testing.",
+  "headline": "Organized prostate cancer screening speeds up diagnosis and reduces patient stress compared to ad-hoc testing.",
+  "why_it_matters": "Prostate cancer affects millions of men worldwide, and faster diagnosis can lead to better treatment outcomes. This study shows that when hospitals set up structured screening programs rather than relying on patients to request tests randomly, men get answers quicker and experience less anxiety. Better-organized systems also mean fewer unnecessary repeat tests and wasted resources.",
+  "key_findings": [
+    "Organized prostate cancer testing programs reduce waiting times between when a man is tested and when he receives his diagnosis, compared to opportunistic testing (testing that happens only when a patient asks for it or a doctor suggests it)",
+    "Structured programs improve how often men actually complete follow-up diagnostic investigations (additional tests needed after an initial screening), meaning fewer patients fall through the cracks",
+    "Men undergoing organized testing report psychological benefits\u2014they feel less anxious because they know what to expect and when results will arrive",
+    "Organized programs perform better as a health system\u2014they catch more cases consistently and reduce confusion about who should be tested and when"
+  ],
+  "methods_snapshot": "Researchers compared two approaches to prostate cancer testing: organized programs (where hospitals systematically invite eligible men and follow a clear protocol) versus opportunistic testing (where testing happens randomly based on individual doctor visits or patient requests). They used both quantitative data (numbers and statistics) and qualitative interviews (talking to patients and doctors about their experiences) to understand what works best.",
+  "glossary": [
+    {
+      "term": "Organized (or systematic) testing program",
+      "definition": "A structured healthcare approach where hospitals actively invite eligible men for screening at scheduled times, following consistent guidelines."
+    },
+    {
+      "term": "Opportunistic testing",
+      "definition": "Testing that happens randomly when a patient visits a doctor for another reason or specifically requests it, rather than through a planned program."
+    },
+    {
+      "term": "Diagnostic waiting times",
+      "definition": "The length of time between when a screening test is done and when a patient receives their diagnosis."
+    },
+    {
+      "term": "PSA (prostate-specific antigen)",
+      "definition": "A protein made by the prostate gland; high levels can indicate prostate cancer, though they can also signal other conditions."
+    },
+    {
+      "term": "Follow-up investigations",
+      "definition": "Additional medical tests performed after an initial screening to confirm or rule out a diagnosis."
+    },
+    {
+      "term": "Adherence",
+      "definition": "How well patients stick to recommended medical procedures and complete all the tests they're supposed to have."
+    }
+  ],
+  "cancer_types": [
+    "prostate cancer"
+  ],
+  "ml_angle": null,
+  "limitations": "The study compares testing systems but doesn't directly measure whether organized programs actually improve patient survival rates or long-term health outcomes. Results may vary depending on the country's healthcare system and resources available, so findings from this research might not apply equally everywhere.",
+  "tags": [
+    "prostate cancer",
+    "screening programs",
+    "diagnostic efficiency",
+    "patient experience",
+    "healthcare systems",
+    "waiting times",
+    "quality of care"
+  ],
+  "study_type": "other",
+  "impact_score": 4
+}
