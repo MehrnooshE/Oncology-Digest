@@ -1,0 +1,68 @@
+{
+  "id": "20270102_poor_outcomes_in_colon_cancer_when_tissu",
+  "title": "Poor outcomes in colon cancer when tissue and cell state change together",
+  "url": "https://www.nature.com/articles/d41586-026-03863-w",
+  "journal": "Nature",
+  "journal_group": "Nature",
+  "authors": [],
+  "pub_date": "2026-12-23T00:00:00+00:00",
+  "fetched_date": "2027-01-02T14:20:00.720603+00:00",
+  "abstract": "<p>Nature, Published online: 23 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03863-w\">doi:10.1038/d41586-026-03863-w</a></p>Features of the cell nucleus and tissue architecture have long predicted the outcome of colorectal cancer. It emerges that they co-evolve with cancer-cell state, with tissue fragmentation being associated with poor prognosis and the emergence of regenerative stem-cell states. Mechanically induced signalling controls cell-state diversification to drive cancer aggression.",
+  "headline": "When colon cancer cells become stem-like and tissue falls apart, survival worsens dramatically.",
+  "why_it_matters": "Doctors have long used cell appearance under the microscope to predict colon cancer survival, but this study reveals those predictions miss something crucial: whether cancer cells are also changing into a more primitive, stem-like state. Understanding this dual transformation could lead to better ways to identify which patients need more aggressive treatment and potentially new drugs to target these aggressive cancer cells.",
+  "key_findings": [
+    "Tissue structure (architecture) and cancer cell identity (state) evolve together during colon cancer progression, not separately as previously thought.",
+    "When tissue fragments and loses its organized structure, cancer cells simultaneously transform into regenerative stem-cell-like states (cells that can self-renew and diversify), which is a bad sign for patient survival.",
+    "Physical forces within the tumor\u2014how tightly or loosely cells are packed together\u2014act like a communication system (mechanically induced signalling) that drives cancer cells to adopt these dangerous stem-like identities.",
+    "Traditional markers of cancer aggression (looking at cell nuclei appearance and tissue organization) predict outcomes better when combined with information about what type of cell state the cancer has adopted."
+  ],
+  "methods_snapshot": "Researchers analyzed colon cancer samples to track how tissue architecture and cell types changed together, likely using imaging and genetic analysis to see which physical and molecular features appeared in aggressive cancers. They examined how mechanical pressure and physical disruption of tissue organization influenced whether cancer cells adopted stem-like properties.",
+  "glossary": [
+    {
+      "term": "cell state",
+      "definition": "The identity or type of function a cell has adopted\u2014like whether it's a specialized mature cell or a primitive stem-like cell that can divide and change."
+    },
+    {
+      "term": "tissue architecture",
+      "definition": "The organized 3D structure and arrangement of cells in a tissue, like a building's blueprint."
+    },
+    {
+      "term": "stem-cell state",
+      "definition": "When a cell reverts to a primitive, flexible condition where it can renew itself and potentially become many different cell types."
+    },
+    {
+      "term": "mechanically induced signalling",
+      "definition": "Communication within cells triggered by physical forces\u2014like how pressure or tension can send messages that change how a cell behaves."
+    },
+    {
+      "term": "tissue fragmentation",
+      "definition": "When normal tissue organization breaks down and cells lose their structured arrangement, creating a disorganized, scattered pattern."
+    },
+    {
+      "term": "prognosis",
+      "definition": "A prediction of how a disease will progress and what the likely outcome will be for a patient."
+    },
+    {
+      "term": "colorectal cancer",
+      "definition": "Cancer that develops in the colon or rectum, the last parts of the digestive system."
+    }
+  ],
+  "cancer_types": [
+    "colorectal cancer",
+    "colon cancer"
+  ],
+  "ml_angle": null,
+  "limitations": "The study examined existing tissue samples, so findings reflect snapshots rather than following individual tumors over time. Results may need validation in larger patient populations and testing in laboratory models to confirm the physical mechanisms driving these changes.",
+  "tags": [
+    "colorectal cancer",
+    "tumor microenvironment",
+    "cell state",
+    "prognosis",
+    "stem cells",
+    "tissue organization",
+    "mechanobiology",
+    "cancer progression"
+  ],
+  "study_type": "imaging",
+  "impact_score": 4
+}

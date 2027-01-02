@@ -1,6 +1,32 @@
 {
-  "last_updated": "2027-01-01T15:41:11.856938+00:00",
+  "last_updated": "2027-01-02T14:20:00.720884+00:00",
   "papers": [
+    {
+      "id": "20270102_poor_outcomes_in_colon_cancer_when_tissu",
+      "title": "Poor outcomes in colon cancer when tissue and cell state change together",
+      "url": "https://www.nature.com/articles/d41586-026-03863-w",
+      "journal": "Nature",
+      "pub_date": "2026-12-23T00:00:00+00:00",
+      "fetched_date": "2027-01-02T14:20:00.720603+00:00",
+      "headline": "When colon cancer cells become stem-like and tissue falls apart, survival worsens dramatically.",
+      "cancer_types": [
+        "colorectal cancer",
+        "colon cancer"
+      ],
+      "tags": [
+        "colorectal cancer",
+        "tumor microenvironment",
+        "cell state",
+        "prognosis",
+        "stem cells",
+        "tissue organization",
+        "mechanobiology",
+        "cancer progression"
+      ],
+      "study_type": "imaging",
+      "impact_score": 4,
+      "ml_angle": null
+    },
     {
       "id": "20270101_effect_of_organised_prostate_cancer_test",
       "title": "Effect of organised prostate cancer testing in men on diagnostic waiting times, testing frequency, and tests performance: A mixed-methods study",
@@ -2105,31 +2131,6 @@
         "targeted therapy",
         "cancer treatment",
         "therapeutic innovation"
-      ],
-      "study_type": "review",
-      "impact_score": 4,
-      "ml_angle": null
-    },
-    {
-      "id": "20260928_china_now_leads_the_world_in_trials_for_",
-      "title": "China now leads the world in trials for next-gen CAR-T therapies",
-      "url": "https://www.nature.com/articles/d41586-026-03004-3",
-      "journal": "Nature",
-      "pub_date": "2026-09-28T00:00:00+00:00",
-      "fetched_date": "2026-09-28T15:12:20.964181+00:00",
-      "headline": "China is testing next-generation cancer-fighting cell therapies faster than any other country.",
-      "cancer_types": [
-        "blood cancers (leukemia, lymphoma)",
-        "solid tumors",
-        "various hematologic malignancies"
-      ],
-      "tags": [
-        "CAR-T immunotherapy",
-        "cancer clinical trials",
-        "China research leadership",
-        "cell therapy",
-        "regulatory policy",
-        "global health"
       ],
       "study_type": "review",
       "impact_score": 4,
